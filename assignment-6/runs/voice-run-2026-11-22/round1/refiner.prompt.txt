@@ -1,0 +1,175 @@
+You are the Refiner of the style guide loop of the game F.A.M-E.D.
+Rules, quoted from the Game Design Document:
+N-VOICE: "Each line needs speaker, event trigger, source context, tone, length and content-review status."
+N-NOINVENT: "Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules."
+
+Source facts (the only facts that are verified):
+Source facts for the judge of rule N-NOINVENT. Each line is a passage of my GDD v8 review text or of my design decisions (see the excerpt files in this folder).
+
+- F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building combat game.
+- The four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden.
+- The current boss is provisionally the Ogre. Its identity, statistics and cards are not source facts yet.
+- Historical references to Bauglor do not establish the identity of this encounter. A line must not name Bauglor or a Troll as the boss.
+- The shared screen puts the board in the center, the Ogre and its intent above it, the four crew portraits along the lower board edge and a five-card fan at the bottom.
+- Ogre intent and target always show outside the log.
+- HP, block and energy show as numbers.
+- The players use cards. The crew is cooperative.
+- Nothing else is verified: no place names, no crew history, no Ogre history, no item names, no numbers for damage or health.
+
+Each item below is a voice line and the Evaluator's findings. Fix exactly what each REASON names. Keep the speaker and the trigger.
+Every line needs all of: id, speaker, trigger, source_context (which source fact the line rests on), tone, length (the word count of text), review_status ("draft, not reviewed"), text.
+
+[
+ {
+  "line": {
+   "id": 1,
+   "speaker": "Captain",
+   "trigger": "fight starts",
+   "text": "Close ranks, crew. Let’s give this brute four problems and no good answers."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 14 words"
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 2,
+   "speaker": "Pathfinder",
+   "trigger": "fight starts",
+   "text": "Cracked floor, low ceiling, one ugly exit. I’ll find us a better one."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 14 words"
+   },
+   {
+    "rule": "N-NOINVENT",
+    "score": 2,
+    "reason": "'Cracked floor,' 'low ceiling,' and 'one ugly exit' invent environmental facts."
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 3,
+   "speaker": "Lorekeeper",
+   "trigger": "fight starts",
+   "text": "Ogre. The old accounts recommend a siege engine. We’ll have to improvise."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 13 words"
+   },
+   {
+    "rule": "N-NOINVENT",
+    "score": 3,
+    "reason": "'The old accounts recommend a siege engine' invents a historical recommendation."
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 4,
+   "speaker": "Vaultwarden",
+   "trigger": "fight starts",
+   "text": "That beast has our next payday hanging from its belt. Mind the valuables."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 13 words"
+   },
+   {
+    "rule": "N-NOINVENT",
+    "score": 2,
+    "reason": "'our next payday' invents loot, and 'hanging from its belt' invents its location and the Ogre's equipment."
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 5,
+   "speaker": "Captain",
+   "trigger": "Ogre shows its intent",
+   "text": "Intent’s above the Board! You see it, you call it—we meet this together."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 15 words"
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 6,
+   "speaker": "Pathfinder",
+   "trigger": "Ogre shows its intent",
+   "text": "There’s the tell. Watch its feet; the shoulders are all bluster."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 12 words"
+   },
+   {
+    "rule": "N-NOINVENT",
+    "score": 2,
+    "reason": "'Watch its feet' invents a reliable tell, and 'the shoulders are all bluster' invents a misleading cue."
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 7,
+   "speaker": "Lorekeeper",
+   "trigger": "Ogre shows its intent",
+   "text": "Ah. That explains the flattened helmets in the entry hall."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 10 words"
+   },
+   {
+    "rule": "N-NOINVENT",
+    "score": 2,
+    "reason": "'flattened helmets' invents items and their condition, and 'the entry hall' invents a location."
+   }
+  ]
+ },
+ {
+  "line": {
+   "id": 8,
+   "speaker": "Vaultwarden",
+   "trigger": "Ogre shows its intent",
+   "text": "I see its proposal. Keep your skulls intact; I’ve invested in this crew."
+  },
+  "findings": [
+   {
+    "rule": "N-VOICE",
+    "score": 1,
+    "reason": "2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 14 words"
+   },
+   {
+    "rule": "N-NOINVENT",
+    "score": 3,
+    "reason": "'I’ve invested in this crew' claims an unverified past investment in the crew."
+   }
+  ]
+ }
+]
+
+Reply with only a JSON list of the rewritten lines.

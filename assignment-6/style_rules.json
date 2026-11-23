@@ -209,6 +209,46 @@
       "measure": "the name 'Board Cabinet' is in the TTS save (checked by the Generator, not scored)",
       "score": null,
       "status": "GENERATOR CHECK (source name, not game output)"
+    },
+    {
+      "id": "N-VOICE",
+      "name": "Voice line fields",
+      "kind": "voice",
+      "rule": "Each crew voice line has speaker, trigger, source context, tone, length and review status.",
+      "source": {
+        "file": "REV",
+        "section": "Crew voice lines",
+        "quote": "Each line needs speaker, event trigger, source context, tone, length and content-review status."
+      },
+      "measure": "counted by code in voice_loop.py: speaker is one of the four seats; trigger, source context, tone and review status are filled; length equals the word count of the text",
+      "threshold": "all six fields correct",
+      "score": {
+        "5": "6 of 6 fields correct",
+        "3": "4 or 5",
+        "1": "3 or fewer"
+      },
+      "band": "Tool setting, not in my GDD: the steps of the score. My GDD gives no length limit, so the tool checks only that the length is true."
+    },
+    {
+      "id": "N-NOINVENT",
+      "name": "No invented lore",
+      "kind": "voice",
+      "rule": "No invented backstory, no claims about unverified bosses, no instruction against the actual rules.",
+      "source": {
+        "file": "REV",
+        "section": "Crew voice lines",
+        "quote": "Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules."
+      },
+      "measure": "judged by the AI model in voice_loop.py against sources/voice_facts.txt; the model returns a score and a reason for each line",
+      "threshold": "score 4 or 5",
+      "score": {
+        "5": "only source facts",
+        "4": "one small unverified detail",
+        "3": "one invented fact",
+        "2": "two or more invented facts",
+        "1": "an unverified boss, or an instruction against the rules"
+      },
+      "band": "Tool setting, not in my GDD: the steps of the score."
     }
   ],
   "open": [
@@ -255,18 +295,6 @@
       "source_check": "REV semantic colour table"
     },
     {
-      "id": "N-VOICE",
-      "rule": "Each crew voice line has speaker, trigger, source context, tone, length and review status",
-      "why": "needs log text; no voice lines in the current rects files",
-      "source_check": "REV, crew voice lines paragraph"
-    },
-    {
-      "id": "N-NOINVENT",
-      "rule": "Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules",
-      "why": "judge rule; needs text and the rulebook",
-      "source_check": "REV, crew voice lines paragraph"
-    },
-    {
       "id": "N-BOSS",
       "rule": "Boss identity",
       "why": "CONFLICT: Ogre (REV, provisional), Bauglor (GDD Rev5 only, for this conflict), Troll (Wk4-5). Not in source until settled",
@@ -284,5 +312,6 @@
       "why": "not in source (known gap)",
       "source_check": "none"
     }
-  ]
+  ],
+  "voice_facts": "sources/voice_facts.txt"
 }

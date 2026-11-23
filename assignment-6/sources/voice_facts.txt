@@ -1,0 +1,11 @@
+Source facts for the judge of rule N-NOINVENT. Each line is a passage of my GDD v8 review text or of my design decisions (see the excerpt files in this folder).
+
+- F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building combat game.
+- The four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden.
+- The current boss is provisionally the Ogre. Its identity, statistics and cards are not source facts yet.
+- Historical references to Bauglor do not establish the identity of this encounter. A line must not name Bauglor or a Troll as the boss.
+- The shared screen puts the board in the center, the Ogre and its intent above it, the four crew portraits along the lower board edge and a five-card fan at the bottom.
+- Ogre intent and target always show outside the log.
+- HP, block and energy show as numbers.
+- The players use cards. The crew is cooperative.
+- Nothing else is verified: no place names, no crew history, no Ogre history, no item names, no numbers for damage or health.

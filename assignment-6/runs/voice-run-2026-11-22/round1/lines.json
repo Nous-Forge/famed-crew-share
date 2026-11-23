@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "speaker": "Captain",
+    "trigger": "fight starts",
+    "text": "Close ranks, crew. Let’s give this brute four problems and no good answers."
+  },
+  {
+    "id": 2,
+    "speaker": "Pathfinder",
+    "trigger": "fight starts",
+    "text": "Cracked floor, low ceiling, one ugly exit. I’ll find us a better one."
+  },
+  {
+    "id": 3,
+    "speaker": "Lorekeeper",
+    "trigger": "fight starts",
+    "text": "Ogre. The old accounts recommend a siege engine. We’ll have to improvise."
+  },
+  {
+    "id": 4,
+    "speaker": "Vaultwarden",
+    "trigger": "fight starts",
+    "text": "That beast has our next payday hanging from its belt. Mind the valuables."
+  },
+  {
+    "id": 5,
+    "speaker": "Captain",
+    "trigger": "Ogre shows its intent",
+    "text": "Intent’s above the Board! You see it, you call it—we meet this together."
+  },
+  {
+    "id": 6,
+    "speaker": "Pathfinder",
+    "trigger": "Ogre shows its intent",
+    "text": "There’s the tell. Watch its feet; the shoulders are all bluster."
+  },
+  {
+    "id": 7,
+    "speaker": "Lorekeeper",
+    "trigger": "Ogre shows its intent",
+    "text": "Ah. That explains the flattened helmets in the entry hall."
+  },
+  {
+    "id": 8,
+    "speaker": "Vaultwarden",
+    "trigger": "Ogre shows its intent",
+    "text": "I see its proposal. Keep your skulls intact; I’ve invested in this crew."
+  }
+]

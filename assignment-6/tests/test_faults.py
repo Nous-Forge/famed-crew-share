@@ -66,6 +66,7 @@ def main(rects_path, out_dir):
     if not [x for x in screens if x["w"] == 1280 and "race" in x["title"]]:
         raise InputError(f"{rects_path} has no screen '1280 x 720 | Choose your race': the planted faults need it")
     _, graded, dropped = generate(lambda m: None)
+    graded = [r for r in graded if r.get("kind") != "voice"]  # the voice rules run in voice_loop.py
     os.makedirs(out_dir, exist_ok=True)
     caught = 0
     lines = []

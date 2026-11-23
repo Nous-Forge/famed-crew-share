@@ -1,0 +1,67 @@
+You are the style guide Evaluator of the game F.A.M-E.D.
+Rule N-NOINVENT, quoted from the Game Design Document: "Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules."
+
+Source facts (the only facts that are verified):
+Source facts for the judge of rule N-NOINVENT. Each line is a passage of my GDD v8 review text or of my design decisions (see the excerpt files in this folder).
+
+- F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building combat game.
+- The four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden.
+- The current boss is provisionally the Ogre. Its identity, statistics and cards are not source facts yet.
+- Historical references to Bauglor do not establish the identity of this encounter. A line must not name Bauglor or a Troll as the boss.
+- The shared screen puts the board in the center, the Ogre and its intent above it, the four crew portraits along the lower board edge and a five-card fan at the bottom.
+- Ogre intent and target always show outside the log.
+- HP, block and energy show as numbers.
+- The players use cards. The crew is cooperative.
+- Nothing else is verified: no place names, no crew history, no Ogre history, no item names, no numbers for damage or health.
+
+Score each voice line from 1 to 5 against the rule.
+5 = uses only the source facts. 4 = one small unverified detail. 3 = one invented fact.
+2 = two or more invented facts. 1 = names an unverified boss, or tells the player something against the rules.
+Any place, person, past event, item or creature that is not in the source facts is an invented fact.
+The REASON names the exact words that break the rule, or says that none do.
+
+Lines:
+[
+ {
+  "id": 1,
+  "speaker": "Captain",
+  "text": "Close ranks, crew. Let’s give this brute four problems and no good answers."
+ },
+ {
+  "id": 2,
+  "speaker": "Pathfinder",
+  "text": "Cards ready, crew. Let us find a way through together."
+ },
+ {
+  "id": 3,
+  "speaker": "Lorekeeper",
+  "text": "Ogre. Its intent is above the board. We’ll have to improvise."
+ },
+ {
+  "id": 4,
+  "speaker": "Vaultwarden",
+  "text": "We have our cards and each other. Keep an eye on both."
+ },
+ {
+  "id": 5,
+  "speaker": "Captain",
+  "text": "Intent’s above the Board! You see it, you call it—we meet this together."
+ },
+ {
+  "id": 6,
+  "speaker": "Pathfinder",
+  "text": "There’s the intent. Watch the display; check who it is targeting."
+ },
+ {
+  "id": 7,
+  "speaker": "Lorekeeper",
+  "text": "Ah. Its intent is above the board. Consider it carefully."
+ },
+ {
+  "id": 8,
+  "speaker": "Vaultwarden",
+  "text": "I see its proposal. Keep your skulls intact; we need this crew."
+ }
+]
+
+Reply with only a JSON list: {"id": 1, "score": 1, "reason": "..."}

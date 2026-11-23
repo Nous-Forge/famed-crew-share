@@ -218,6 +218,7 @@ def evaluate_extra(screen, rules, png_path, tts_path):
 
 def evaluate(screens, rules, log, rnd, png_dir=None, tts_path=None, desat_dir=None, orig_dir=None):
     rows = []
+    rules = [r for r in rules if r.get("kind") != "voice"]  # the two voice rules run in voice_loop.py
     core = [r for r in rules if r["id"] not in EXTRA]
     extra = [r for r in rules if r["id"] in EXTRA]
     caps = ae.capture_screens(png_dir) if png_dir else []

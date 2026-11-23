@@ -10,3 +10,14 @@ Core Combat | E8000D
 
 [Look, first paragraph]
 vintage black and white
+
+[Crew voice lines]
+Crew voice lines are a required pipeline output. Each line needs speaker, event trigger, source context, tone, length and content-review status. Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules.
+
+[The provisional Ogre encounter]
+The current boss is provisionally the Ogre.
+Historical references to Bauglor are preserved as earlier lore and earlier GDD language; they do not establish the identity of this encounter.
+
+[Screen layout]
+The shared screen puts the board in the center, the Ogre and its intent above it, the four crew portraits along the lower board edge and a five-card fan at the bottom.
+HP, block and energy show as numbers.

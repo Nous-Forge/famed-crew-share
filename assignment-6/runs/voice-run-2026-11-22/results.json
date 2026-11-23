@@ -1,0 +1,192 @@
+{
+  "history": [
+    {
+      "round": 1,
+      "under_target": 14
+    },
+    {
+      "round": 2,
+      "under_target": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 1,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 2,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 2,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 3,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 3,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 4,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 4,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 5,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 5,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 6,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 6,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 7,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 7,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    },
+    {
+      "id": 8,
+      "rule": "N-VOICE",
+      "score": 5,
+      "reason": "6 of 6 fields correct"
+    },
+    {
+      "id": 8,
+      "rule": "N-NOINVENT",
+      "score": 5,
+      "reason": "None do."
+    }
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "Captain",
+      "trigger": "fight starts",
+      "source_context": "The four seats are Captain, Pathfinder, Lorekeeper and Vaultwarden. The crew is cooperative.",
+      "tone": "Confident, rallying",
+      "length": 14,
+      "review_status": "draft, not reviewed",
+      "text": "Close ranks, crew. Let’s give this brute four problems and no good answers."
+    },
+    {
+      "id": 2,
+      "speaker": "Pathfinder",
+      "trigger": "fight starts",
+      "source_context": "The players use cards. The crew is cooperative.",
+      "tone": "Alert, resourceful",
+      "length": 10,
+      "review_status": "draft, not reviewed",
+      "text": "Cards ready, crew. Let us find a way through together."
+    },
+    {
+      "id": 3,
+      "speaker": "Lorekeeper",
+      "trigger": "fight starts",
+      "source_context": "The current boss is provisionally the Ogre. Its intent appears above the board.",
+      "tone": "Dry, thoughtful",
+      "length": 12,
+      "review_status": "draft, not reviewed",
+      "text": "Ogre. Its intent is above the board. We’ll have to improvise."
+    },
+    {
+      "id": 4,
+      "speaker": "Vaultwarden",
+      "trigger": "fight starts",
+      "source_context": "The players use cards. The crew is cooperative.",
+      "tone": "Practical, protective",
+      "length": 12,
+      "review_status": "draft, not reviewed",
+      "text": "We have our cards and each other. Keep an eye on both."
+    },
+    {
+      "id": 5,
+      "speaker": "Captain",
+      "trigger": "Ogre shows its intent",
+      "source_context": "Ogre intent appears above the board and always shows outside the log. The crew is cooperative.",
+      "tone": "Commanding, encouraging",
+      "length": 15,
+      "review_status": "draft, not reviewed",
+      "text": "Intent’s above the Board! You see it, you call it—we meet this together."
+    },
+    {
+      "id": 6,
+      "speaker": "Pathfinder",
+      "trigger": "Ogre shows its intent",
+      "source_context": "Ogre intent and target always show outside the log.",
+      "tone": "Observant, focused",
+      "length": 12,
+      "review_status": "draft, not reviewed",
+      "text": "There’s the intent. Watch the display; check who it is targeting."
+    },
+    {
+      "id": 7,
+      "speaker": "Lorekeeper",
+      "trigger": "Ogre shows its intent",
+      "source_context": "Ogre intent appears above the board.",
+      "tone": "Dry, analytical",
+      "length": 10,
+      "review_status": "draft, not reviewed",
+      "text": "Ah. Its intent is above the board. Consider it carefully."
+    },
+    {
+      "id": 8,
+      "speaker": "Vaultwarden",
+      "trigger": "Ogre shows its intent",
+      "source_context": "Ogre intent is displayed. The crew is cooperative.",
+      "tone": "Wry, protective",
+      "length": 12,
+      "review_status": "draft, not reviewed",
+      "text": "I see its proposal. Keep your skulls intact; we need this crew."
+    }
+  ]
+}

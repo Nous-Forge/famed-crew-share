@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "score": 5,
+    "reason": "None do; the line uses cooperative encouragement and metaphor."
+  },
+  {
+    "id": 2,
+    "score": 2,
+    "reason": "'Cracked floor,' 'low ceiling,' and 'one ugly exit' invent environmental facts."
+  },
+  {
+    "id": 3,
+    "score": 3,
+    "reason": "'The old accounts recommend a siege engine' invents a historical recommendation."
+  },
+  {
+    "id": 4,
+    "score": 2,
+    "reason": "'our next payday' invents loot, and 'hanging from its belt' invents its location and the Ogre's equipment."
+  },
+  {
+    "id": 5,
+    "score": 5,
+    "reason": "None do; intent appears above the board, and the crew is cooperative."
+  },
+  {
+    "id": 6,
+    "score": 2,
+    "reason": "'Watch its feet' invents a reliable tell, and 'the shoulders are all bluster' invents a misleading cue."
+  },
+  {
+    "id": 7,
+    "score": 2,
+    "reason": "'flattened helmets' invents items and their condition, and 'the entry hall' invents a location."
+  },
+  {
+    "id": 8,
+    "score": 3,
+    "reason": "'I’ve invested in this crew' claims an unverified past investment in the crew."
+  }
+]

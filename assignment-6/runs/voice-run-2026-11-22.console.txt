@@ -1,0 +1,65 @@
+GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
+MODEL claude: exit 1, no JSON list in the reply
+MODEL codex answered generator: 8 item(s)
+GENERATE line 1 | Captain | fight starts | "Close ranks, crew. Let’s give this brute four problems and no good answers."
+GENERATE line 2 | Pathfinder | fight starts | "Cracked floor, low ceiling, one ugly exit. I’ll find us a better one."
+GENERATE line 3 | Lorekeeper | fight starts | "Ogre. The old accounts recommend a siege engine. We’ll have to improvise."
+GENERATE line 4 | Vaultwarden | fight starts | "That beast has our next payday hanging from its belt. Mind the valuables."
+GENERATE line 5 | Captain | Ogre shows its intent | "Intent’s above the Board! You see it, you call it—we meet this together."
+GENERATE line 6 | Pathfinder | Ogre shows its intent | "There’s the tell. Watch its feet; the shoulders are all bluster."
+GENERATE line 7 | Lorekeeper | Ogre shows its intent | "Ah. That explains the flattened helmets in the entry hall."
+GENERATE line 8 | Vaultwarden | Ogre shows its intent | "I see its proposal. Keep your skulls intact; I’ve invested in this crew."
+--- ROUND 1 ---
+MODEL claude: exit 1, no JSON list in the reply
+MODEL codex answered evaluator: 8 item(s)
+ROUND 1 EVAL line 1 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 14 words
+ROUND 1 EVAL line 1 | N-NOINVENT | score 5 | meets target | None do; the line uses cooperative encouragement and metaphor.
+ROUND 1 EVAL line 2 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 14 words
+ROUND 1 EVAL line 2 | N-NOINVENT | score 2 | below target | 'Cracked floor,' 'low ceiling,' and 'one ugly exit' invent environmental facts.
+ROUND 1 EVAL line 3 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 13 words
+ROUND 1 EVAL line 3 | N-NOINVENT | score 3 | below target | 'The old accounts recommend a siege engine' invents a historical recommendation.
+ROUND 1 EVAL line 4 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 13 words
+ROUND 1 EVAL line 4 | N-NOINVENT | score 2 | below target | 'our next payday' invents loot, and 'hanging from its belt' invents its location and the Ogre's equipment.
+ROUND 1 EVAL line 5 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 15 words
+ROUND 1 EVAL line 5 | N-NOINVENT | score 5 | meets target | None do; intent appears above the board, and the crew is cooperative.
+ROUND 1 EVAL line 6 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 12 words
+ROUND 1 EVAL line 6 | N-NOINVENT | score 2 | below target | 'Watch its feet' invents a reliable tell, and 'the shoulders are all bluster' invents a misleading cue.
+ROUND 1 EVAL line 7 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 10 words
+ROUND 1 EVAL line 7 | N-NOINVENT | score 2 | below target | 'flattened helmets' invents items and their condition, and 'the entry hall' invents a location.
+ROUND 1 EVAL line 8 | N-VOICE | score 1 | below target | 2 of 6 fields correct: source context is missing; tone is missing; review status is missing; length says None, the text has 14 words
+ROUND 1 EVAL line 8 | N-NOINVENT | score 3 | below target | 'I’ve invested in this crew' claims an unverified past investment in the crew.
+ROUND 1 RESULT: 14 of 16 row(s) under target (score below 4)
+MODEL claude: exit 1, no JSON list in the reply
+MODEL codex answered refiner: 8 item(s)
+REFINE line 1: "Close ranks, crew. Let’s give this brute four problems and no good answers." -> "Close ranks, crew. Let’s give this brute four problems and no good answers."
+REFINE line 2: "Cracked floor, low ceiling, one ugly exit. I’ll find us a better one." -> "Cards ready, crew. Let us find a way through together."
+REFINE line 3: "Ogre. The old accounts recommend a siege engine. We’ll have to improvise." -> "Ogre. Its intent is above the board. We’ll have to improvise."
+REFINE line 4: "That beast has our next payday hanging from its belt. Mind the valuables." -> "We have our cards and each other. Keep an eye on both."
+REFINE line 5: "Intent’s above the Board! You see it, you call it—we meet this together." -> "Intent’s above the Board! You see it, you call it—we meet this together."
+REFINE line 6: "There’s the tell. Watch its feet; the shoulders are all bluster." -> "There’s the intent. Watch the display; check who it is targeting."
+REFINE line 7: "Ah. That explains the flattened helmets in the entry hall." -> "Ah. Its intent is above the board. Consider it carefully."
+REFINE line 8: "I see its proposal. Keep your skulls intact; I’ve invested in this crew." -> "I see its proposal. Keep your skulls intact; we need this crew."
+ROUND 1 REFINE: the model rewrote 8 line(s) from the reasons
+--- ROUND 2 ---
+MODEL claude: exit 1, no JSON list in the reply
+MODEL codex answered evaluator: 8 item(s)
+ROUND 2 EVAL line 1 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 1 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 2 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 2 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 3 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 3 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 4 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 4 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 5 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 5 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 6 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 6 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 7 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 7 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 EVAL line 8 | N-VOICE | score 5 | meets target | 6 of 6 fields correct
+ROUND 2 EVAL line 8 | N-NOINVENT | score 5 | meets target | None do.
+ROUND 2 RESULT: 0 of 16 row(s) under target (score below 4)
+ROUND 2 STOP: every row meets the target
+DONE: 16 rule-line rows, 0 under target (score below 4)

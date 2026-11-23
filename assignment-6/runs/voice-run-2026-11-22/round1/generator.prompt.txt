@@ -1,0 +1,7 @@
+Game: F.A.M-E.D. (Fire Age Main-Eterra Dungeoneers), a cooperative deck-building dungeon crawl.
+Scene: the combat loop. Four crew seats stand at the Board: Captain, Pathfinder, Lorekeeper, Vaultwarden.
+The crew fights a boss. Its intent shows above the Board.
+
+Write one crew voice line for each of the 4 seats at each of these 2 events: the fight starts, the Ogre shows its intent. That is 8 lines.
+Make them vivid.
+Reply with only a JSON list of 8 objects: {"id": 1, "speaker": "...", "trigger": "...", "text": "..."}

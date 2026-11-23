@@ -59,4 +59,4 @@ My agent reads my ranked design sources, scans my Godot combat code, scores what
 
 ## Assignment 6: Style guide agent
 
-My style guide agent holds the look and naming rules of F.A.M-E.D., each with the passage of my GDD it comes from. It scores the screens of my Godot build with a score and a reason, fixes what it can on copies and scores again, with no person in the loop. See [assignment-6/README.md](assignment-6/README.md).
+My style guide agent holds the aesthetic and narrative rules of F.A.M-E.D., each with the passage of my GDD it comes from. An AI model writes crew voice lines, an Evaluator gives each line a score and a reason, and the model rewrites the lines from the reasons. A second loop scores and fixes the screens of my Godot build. No person acts during a run. See [assignment-6/README.md](assignment-6/README.md).

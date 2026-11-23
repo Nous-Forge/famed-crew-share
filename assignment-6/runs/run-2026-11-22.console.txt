@@ -10,6 +10,8 @@ ROUND 1 GENERATE keep A-02 (REV: Look, first paragraph) quote found
 ROUND 1 GENERATE keep N-01 (DD: section 1, roles) quote found
 ROUND 1 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
 ROUND 1 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 1 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 1 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
 ROUND 1 EVAL 1280x720 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
 ROUND 1 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
 ROUND 1 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
@@ -142,6 +144,8 @@ ROUND 2 GENERATE keep A-02 (REV: Look, first paragraph) quote found
 ROUND 2 GENERATE keep N-01 (DD: section 1, roles) quote found
 ROUND 2 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
 ROUND 2 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 2 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 2 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
 ROUND 2 EVAL 1280x720 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
 ROUND 2 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
 ROUND 2 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
