@@ -56,3 +56,7 @@ Editable Word sources stay local for future updates.
 ## Assignment 5: Goal-oriented coding agent
 
 My agent reads my ranked design sources, scans my Godot combat code, scores what is missing and writes the code for the top gap. See [assignment-5/README.md](assignment-5/README.md).
+
+## Assignment 6: Style guide agent
+
+My style guide agent holds the look and naming rules of F.A.M-E.D., each with the passage of my GDD it comes from. It scores the screens of my Godot build with a score and a reason, fixes what it can on copies and scores again, with no person in the loop. See [assignment-6/README.md](assignment-6/README.md).

@@ -1,0 +1,6 @@
+EXCERPT of: Tabletop Simulator save 22 (the playable tabletop prototype)  (source key TTS in style_rules.json)
+This public file holds only the passages that style_rules.json quotes, each under its section name.
+The full file stays private. On my PC the Generator checks the same quotes against the full file.
+
+[object list (Nickname entries)]
+Board Cabinet

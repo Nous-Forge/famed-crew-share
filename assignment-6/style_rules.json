@@ -1,0 +1,277 @@
+{
+  "_about": "Style guide rules for F.A.M-E.D. (GDD v8 first; Rev5 only for the boss-name conflict). Every graded rule cites a source and a section and carries the quoted passage. The Generator checks each quote against its source file before a rule is used. A rule whose quote does not match is dropped and listed. No threshold is invented in silence: a band that no source gives is marked 'flagged' in the rule and listed under 'open'. A rule with no source threshold is OPEN, not graded. Scores are 1-5 with a REASON; the report column is 'meets target (score >= 4)'. In this public copy each source file is an excerpt that holds only the passages quoted here; the full GDD files stay private. The designer's spoken direction (playtest and review notes) is not in this public copy.",
+  "scoring": {
+    "target": "score >= 4",
+    "scale": "1 (worst) to 5 (best)",
+    "null": "not measured: the reason is given, no score"
+  },
+  "source_rank": [
+    "TTS_Save_22.json (wins)",
+    "GDD v8 review",
+    "DESIGN-DECISIONS.md sections 2 and 13",
+    "Wk2 rulebook v1.1 (lore)",
+    "Wk12 and Wk6 start guides"
+  ],
+  "sources": {
+    "TTS": {
+      "path": "sources/TTS.excerpt.txt",
+      "type": "text",
+      "note": "excerpt of: Tabletop Simulator save 22 (the playable tabletop prototype). Only the passages the rules quote."
+    },
+    "REV": {
+      "path": "sources/REV.excerpt.txt",
+      "type": "text",
+      "note": "excerpt of: GDD v8 review text (Assignment 4 GDD). Only the passages the rules quote."
+    },
+    "DD": {
+      "path": "sources/DD.excerpt.txt",
+      "type": "text",
+      "note": "excerpt of: Assignment 4 design decisions. Only the passages the rules quote."
+    }
+  },
+  "graded": [
+    {
+      "id": "G-01",
+      "name": "No overlap",
+      "kind": "layout",
+      "rule": "Readable cards, intent and motion.",
+      "source": {
+        "file": "REV",
+        "section": "Pixel and text table, row W3",
+        "quote": "Readable cards, intent and motion"
+      },
+      "measure": "overlap_pairs count per screen",
+      "threshold": "0 overlapping pairs",
+      "score": {
+        "5": "0 pairs",
+        "2": "1 or 2 pairs",
+        "1": "3 or more pairs"
+      }
+    },
+    {
+      "id": "G-02",
+      "name": "Text fits, no shrink",
+      "kind": "layout",
+      "rule": "Scroll or expand the hand; never shrink text.",
+      "source": {
+        "file": "DD",
+        "section": "section 13, Board and log",
+        "quote": "Scroll or expand the hand; never shrink text"
+      },
+      "measure": "fits flag per element",
+      "threshold": "every text element fits its box",
+      "score": {
+        "5": "all fit",
+        "2": "one or more do not fit"
+      }
+    },
+    {
+      "id": "G-03",
+      "name": "Contained in screen",
+      "kind": "layout",
+      "rule": "Readable cards, intent and motion (elements stay on the screen).",
+      "source": {
+        "file": "REV",
+        "section": "Pixel and text table, row W3",
+        "quote": "Readable cards, intent and motion"
+      },
+      "measure": "inside flag, plus geometry check against the screen",
+      "threshold": "every element inside its screen",
+      "score": {
+        "5": "all inside",
+        "1": "one or more outside or hidden"
+      }
+    },
+    {
+      "id": "G-04",
+      "name": "Log at the right",
+      "kind": "layout",
+      "rule": "3 log tabs at the right.",
+      "source": {
+        "file": "DD",
+        "section": "section 13, Board and log",
+        "quote": "3 log tabs at the right"
+      },
+      "measure": "log element centre x in the right half and inside",
+      "threshold": "centre in right half and inside",
+      "score": {
+        "5": "right half and inside",
+        "2": "right half but not inside",
+        "1": "not in right half"
+      },
+      "needs": "an element whose name contains 'log'; otherwise not measured"
+    },
+    {
+      "id": "G-05",
+      "name": "Boss intent",
+      "kind": "layout",
+      "rule": "Ogre intent and target always show outside the log.",
+      "source": {
+        "file": "DD",
+        "section": "section 13, Board and log",
+        "quote": "Ogre intent and target always show outside the log"
+      },
+      "measure": "overlap area between an element named 'intent' or 'ogre' and an element named 'log'",
+      "threshold": "0 px2",
+      "score": {
+        "5": "0 px2",
+        "1": "any overlap"
+      },
+      "needs": "elements named 'intent' or 'ogre', and one named 'log'; otherwise not measured"
+    },
+    {
+      "id": "A-01",
+      "name": "Loop colours from the palette",
+      "kind": "aesthetic",
+      "rule": "Core Combat | E8000D (palette row; loop colours are listed in GDD v8 review).",
+      "source": {
+        "file": "REV",
+        "section": "Semantic colour family table",
+        "quote": "Core Combat | E8000D"
+      },
+      "measure": "sampled colour in the PNG capture; not in rects.txt",
+      "threshold": "hex as written; tolerance not written (open)",
+      "score": null,
+      "status": "NEEDS PNG",
+      "band": "flagged: colour tolerance 24 (RGB distance). Chosen by Lead Designer, not in source (open O-PALETTE-TOL)"
+    },
+    {
+      "id": "A-02",
+      "name": "Black and white base; colour only on boss and artifact cards",
+      "kind": "aesthetic",
+      "rule": "The established tabletop direction is vintage black and white. Some boss and artifact cards already carry color.",
+      "source": {
+        "file": "REV",
+        "section": "Look, first paragraph",
+        "quote": "vintage black and white"
+      },
+      "measure": "saturation of non-boss, non-artifact elements in the PNG capture; not in rects.txt",
+      "threshold": "colour allowed only on boss and artifact cards",
+      "score": null,
+      "status": "NEEDS PNG",
+      "band": "flagged: chroma share of pixels: 5 under 5 percent, 3 under 20 percent, 1 otherwise. Chosen by Lead Designer, not in source (open O-CHROMA-BAND). Pixels inside the Board and Artifacts boxes of WxH_rects.json are left out (the mask)"
+    },
+    {
+      "id": "N-01",
+      "name": "Four seats",
+      "kind": "narrative",
+      "rule": "Captain, Pathfinder, Lorekeeper, Vaultwarden (the four seats).",
+      "source": {
+        "file": "DD",
+        "section": "section 1, roles",
+        "quote": "Captain, Pathfinder, Lorekeeper, Vaultwarden"
+      },
+      "measure": "role names visible on the party screen; not in rects.txt names",
+      "threshold": "all four present, one of each",
+      "score": null,
+      "status": "NEEDS TEXT"
+    },
+    {
+      "id": "N-02",
+      "name": "Board in the centre",
+      "kind": "layout",
+      "rule": "board in the center",
+      "source": {
+        "file": "DD",
+        "section": "section 2, Look and feel (line 27)",
+        "quote": "board in the center"
+      },
+      "measure": "centre of the element named 'board' (rects.txt) against screen centre",
+      "threshold": "centre within the band in the flagged tolerance below",
+      "score": {
+        "5": "within band",
+        "1": "outside band"
+      },
+      "band": "flagged: 10 percent of screen width. Chosen by Lead Designer, not in source (open O-CENTRE-BAND)",
+      "needs": "an element named 'board'"
+    },
+    {
+      "id": "N-03",
+      "name": "Board Cabinet object exists in the TTS save (top-ranked source)",
+      "kind": "source",
+      "rule": "Board Cabinet is the board object name in the TTS save.",
+      "source": {
+        "file": "TTS",
+        "section": "object list (Nickname entries)",
+        "quote": "Board Cabinet"
+      },
+      "measure": "the name 'Board Cabinet' is in the TTS save (checked by the Generator, not scored)",
+      "score": null,
+      "status": "GENERATOR CHECK (source name, not game output)"
+    }
+  ],
+  "open": [
+    {
+      "id": "O-SPACING",
+      "rule": "Gap between neighbours",
+      "why": "no source threshold; the 8 px in the request is not in any source",
+      "source_check": "not found in REV, DD, TTS"
+    },
+    {
+      "id": "O-CLUTTER",
+      "rule": "Element count and interactive count per view",
+      "why": "no source threshold for count or area",
+      "source_check": "not found in REV, DD, TTS"
+    },
+    {
+      "id": "O-BALANCE",
+      "rule": "Left and right weight within 20 percent",
+      "why": "no source threshold",
+      "source_check": "not found in REV, DD, TTS"
+    },
+    {
+      "id": "O-MINTEXT",
+      "rule": "Minimum text size",
+      "why": "REV and DD say scroll, never shrink; no point size",
+      "source_check": "no numeric value"
+    },
+    {
+      "id": "O-CONTRAST",
+      "rule": "Text 4.5:1 and icon 3:1 contrast",
+      "why": "no source threshold",
+      "source_check": "not found in REV, DD, TTS"
+    },
+    {
+      "id": "O-WORDS",
+      "rule": "Label 4 words or fewer; text block 25 words or fewer",
+      "why": "no source threshold",
+      "source_check": "not found in REV, DD, TTS"
+    },
+    {
+      "id": "O-PALETTE-TOL",
+      "rule": "Colour tolerance for the hex values",
+      "why": "hex values are in REV; tolerance is not written",
+      "source_check": "REV semantic colour table"
+    },
+    {
+      "id": "N-VOICE",
+      "rule": "Each crew voice line has speaker, trigger, source context, tone, length and review status",
+      "why": "needs log text; no voice lines in the current rects files",
+      "source_check": "REV, crew voice lines paragraph"
+    },
+    {
+      "id": "N-NOINVENT",
+      "rule": "Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules",
+      "why": "judge rule; needs text and the rulebook",
+      "source_check": "REV, crew voice lines paragraph"
+    },
+    {
+      "id": "N-BOSS",
+      "rule": "Boss identity",
+      "why": "CONFLICT: Ogre (REV, provisional), Bauglor (GDD Rev5 only, for this conflict), Troll (Wk4-5). Not in source until settled",
+      "source_check": "Rev5 PDF for Bauglor only"
+    },
+    {
+      "id": "N-EFFECT",
+      "rule": "Artifact and consumable effect text",
+      "why": "not in source (known gap)",
+      "source_check": "none"
+    },
+    {
+      "id": "N-DUNGEON",
+      "rule": "Dungeon story",
+      "why": "not in source (known gap)",
+      "source_check": "none"
+    }
+  ]
+}

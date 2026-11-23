@@ -1,0 +1,14 @@
+EXCERPT of: Assignment 4 design decisions  (source key DD in style_rules.json)
+This public file holds only the passages that style_rules.json quotes, each under its section name.
+The full file stays private. On my PC the Generator checks the same quotes against the full file.
+
+[section 13, Board and log]
+Scroll or expand the hand; never shrink text
+3 log tabs at the right
+Ogre intent and target always show outside the log
+
+[section 1, roles]
+Captain, Pathfinder, Lorekeeper, Vaultwarden
+
+[section 2, Look and feel (line 27)]
+board in the center

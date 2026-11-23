@@ -1,0 +1,143 @@
+1280 x 720 | Choose your race
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (586.0, 171.0), S: (168.0, 28.0)] | true | true
+@Button@89 | [P: (519.0, 434.0), S: (240.0, 44.0)] | true | true
+Dwarf | [P: (395.0, 270.0), S: (120.0, 152.0)] | true | true
+Man | [P: (579.0, 270.0), S: (120.0, 152.0)] | true | true
+Elf | [P: (763.0, 270.0), S: (120.0, 152.0)] | true | true
+Overlaps: 0
+
+1280 x 720 | Choose your class
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (584.0, 111.0), S: (173.0, 28.0)] | true | true
+@Button@89 | [P: (520.0, 454.0), S: (240.0, 44.0)] | true | true
+@Button@91 | [P: (174.0, 510.0), S: (932.0, 28.0)] | true | true
+@TextureRect@21 | [P: (174.0, 210.0), S: (932.0, 96.0)] | true | true
+Class_captain | [P: (174.0, 310.0), S: (224.0, 72.0)] | true | true
+Class_pathfinder | [P: (410.0, 310.0), S: (224.0, 72.0)] | true | true
+Class_lorekeeper | [P: (646.0, 310.0), S: (224.0, 72.0)] | true | true
+Class_vaultwarden | [P: (882.0, 310.0), S: (224.0, 72.0)] | true | true
+Overlaps: 0
+
+1280 x 720 | This is your party
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (588.0, 18.0), S: (166.0, 28.0)] | true | true
+@Button@89 | [P: (520.0, 595.0), S: (240.0, 44.0)] | true | true
+@Button@91 | [P: (150.0, 651.0), S: (980.0, 28.0)] | true | true
+PartyClass0 | [P: (162.0, 209.0), S: (212.0, 28.0)] | true | true
+PartyRace0 | [P: (162.0, 245.0), S: (212.0, 28.0)] | true | true
+@TextureRect@30 | [P: (162.0, 129.0), S: (212.0, 72.0)] | true | true
+PartyClass1 | [P: (410.0, 209.0), S: (212.0, 28.0)] | true | true
+PartyRace1 | [P: (410.0, 245.0), S: (212.0, 28.0)] | true | true
+@TextureRect@45 | [P: (410.0, 129.0), S: (212.0, 72.0)] | true | true
+PartyClass2 | [P: (658.0, 209.0), S: (212.0, 28.0)] | true | true
+PartyRace2 | [P: (658.0, 245.0), S: (212.0, 28.0)] | true | true
+@TextureRect@60 | [P: (658.0, 129.0), S: (212.0, 72.0)] | true | true
+PartyClass3 | [P: (906.0, 209.0), S: (212.0, 28.0)] | true | true
+PartyRace3 | [P: (906.0, 245.0), S: (212.0, 28.0)] | true | true
+@TextureRect@75 | [P: (906.0, 129.0), S: (212.0, 72.0)] | true | true
+PartySheet0 | [P: (162.0, 281.0), S: (212.0, 250.0)] | true | true
+PartySheet1 | [P: (410.0, 281.0), S: (212.0, 227.0)] | true | true
+PartySheet2 | [P: (658.0, 281.0), S: (212.0, 227.0)] | true | true
+PartySheet3 | [P: (906.0, 281.0), S: (212.0, 227.0)] | true | true
+Captain (copy label) | [P: (0.0, 0.0), S: (140.0, 28.0)] | true | true
+Pathfinder (copy label) | [P: (144.0, 0.0), S: (140.0, 28.0)] | true | true
+Lorekeeper (copy label) | [P: (288.0, 0.0), S: (140.0, 28.0)] | true | true
+Vaultwarden (copy label) | [P: (432.0, 0.0), S: (140.0, 28.0)] | true | true
+Overlaps: 0
+
+1920 x 1080 | Choose your race
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (879.0, 256.5), S: (252.0, 42.0)] | true | true
+@Button@89 | [P: (778.5, 651.0), S: (360.0, 66.0)] | true | true
+Dwarf | [P: (592.5, 405.0), S: (180.0, 228.0)] | true | true
+Man | [P: (868.5, 405.0), S: (180.0, 228.0)] | true | true
+Elf | [P: (1144.5, 405.0), S: (180.0, 228.0)] | true | true
+Overlaps: 0
+
+1920 x 1080 | Choose your class
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (876.0, 166.5), S: (259.5, 42.0)] | true | true
+@Button@89 | [P: (780.0, 681.0), S: (360.0, 66.0)] | true | true
+@Button@91 | [P: (261.0, 765.0), S: (1398.0, 42.0)] | true | true
+@TextureRect@21 | [P: (261.0, 315.0), S: (1398.0, 144.0)] | true | true
+Class_captain | [P: (261.0, 465.0), S: (336.0, 108.0)] | true | true
+Class_pathfinder | [P: (615.0, 465.0), S: (336.0, 108.0)] | true | true
+Class_lorekeeper | [P: (969.0, 465.0), S: (336.0, 108.0)] | true | true
+Class_vaultwarden | [P: (1323.0, 465.0), S: (336.0, 108.0)] | true | true
+Overlaps: 0
+
+1920 x 1080 | This is your party
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (882.0, 27.0), S: (249.0, 42.0)] | true | true
+@Button@89 | [P: (780.0, 892.5), S: (360.0, 66.0)] | true | true
+@Button@91 | [P: (225.0, 976.5), S: (1470.0, 42.0)] | true | true
+PartyClass0 | [P: (243.0, 313.5), S: (318.0, 42.0)] | true | true
+PartyRace0 | [P: (243.0, 367.5), S: (318.0, 42.0)] | true | true
+@TextureRect@30 | [P: (243.0, 193.5), S: (318.0, 108.0)] | true | true
+PartyClass1 | [P: (615.0, 313.5), S: (318.0, 42.0)] | true | true
+PartyRace1 | [P: (615.0, 367.5), S: (318.0, 42.0)] | true | true
+@TextureRect@45 | [P: (615.0, 193.5), S: (318.0, 108.0)] | true | true
+PartyClass2 | [P: (987.0, 313.5), S: (318.0, 42.0)] | true | true
+PartyRace2 | [P: (987.0, 367.5), S: (318.0, 42.0)] | true | true
+@TextureRect@60 | [P: (987.0, 193.5), S: (318.0, 108.0)] | true | true
+PartyClass3 | [P: (1359.0, 313.5), S: (318.0, 42.0)] | true | true
+PartyRace3 | [P: (1359.0, 367.5), S: (318.0, 42.0)] | true | true
+@TextureRect@75 | [P: (1359.0, 193.5), S: (318.0, 108.0)] | true | true
+PartySheet0 | [P: (243.0, 421.5), S: (318.0, 375.0)] | true | true
+PartySheet1 | [P: (615.0, 421.5), S: (318.0, 340.5)] | true | true
+PartySheet2 | [P: (987.0, 421.5), S: (318.0, 340.5)] | true | true
+PartySheet3 | [P: (1359.0, 421.5), S: (318.0, 340.5)] | true | true
+Captain (copy label) | [P: (0.0, 0.0), S: (140.0, 28.0)] | true | true
+Pathfinder (copy label) | [P: (144.0, 0.0), S: (140.0, 28.0)] | true | true
+Lorekeeper (copy label) | [P: (288.0, 0.0), S: (140.0, 28.0)] | true | true
+Vaultwarden (copy label) | [P: (432.0, 0.0), S: (140.0, 28.0)] | true | true
+Overlaps: 0
+
+2000 x 1125 | Choose your race
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (915.6, 267.2), S: (262.5, 43.8)] | true | true
+@Button@89 | [P: (810.9, 678.1), S: (375.0, 68.8)] | true | true
+Dwarf | [P: (617.2, 421.9), S: (187.5, 237.5)] | true | true
+Man | [P: (904.7, 421.9), S: (187.5, 237.5)] | true | true
+Elf | [P: (1192.2, 421.9), S: (187.5, 237.5)] | true | true
+Overlaps: 0
+
+2000 x 1125 | Choose your class
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (912.5, 173.4), S: (270.3, 43.8)] | true | true
+@Button@89 | [P: (812.5, 709.4), S: (375.0, 68.8)] | true | true
+@Button@91 | [P: (271.9, 796.9), S: (1456.2, 43.8)] | true | true
+@TextureRect@21 | [P: (271.9, 328.1), S: (1456.2, 150.0)] | true | true
+Class_captain | [P: (271.9, 484.4), S: (350.0, 112.5)] | true | true
+Class_pathfinder | [P: (640.6, 484.4), S: (350.0, 112.5)] | true | true
+Class_lorekeeper | [P: (1009.4, 484.4), S: (350.0, 112.5)] | true | true
+Class_vaultwarden | [P: (1378.1, 484.4), S: (350.0, 112.5)] | true | true
+Overlaps: 0
+
+2000 x 1125 | This is your party
+Element | Screen rect | Inside | Text fits
+@Label@8 | [P: (918.8, 28.1), S: (259.4, 43.8)] | true | true
+@Button@89 | [P: (812.5, 929.7), S: (375.0, 68.8)] | true | true
+@Button@91 | [P: (234.4, 1017.2), S: (1531.2, 43.8)] | true | true
+PartyClass0 | [P: (253.1, 326.6), S: (331.2, 43.8)] | true | true
+PartyRace0 | [P: (253.1, 382.8), S: (331.2, 43.8)] | true | true
+@TextureRect@30 | [P: (253.1, 201.6), S: (331.2, 112.5)] | true | true
+PartyClass1 | [P: (640.6, 326.6), S: (331.2, 43.8)] | true | true
+PartyRace1 | [P: (640.6, 382.8), S: (331.2, 43.8)] | true | true
+@TextureRect@45 | [P: (640.6, 201.6), S: (331.2, 112.5)] | true | true
+PartyClass2 | [P: (1028.1, 326.6), S: (331.2, 43.8)] | true | true
+PartyRace2 | [P: (1028.1, 382.8), S: (331.2, 43.8)] | true | true
+@TextureRect@60 | [P: (1028.1, 201.6), S: (331.2, 112.5)] | true | true
+PartyClass3 | [P: (1415.6, 326.6), S: (331.2, 43.8)] | true | true
+PartyRace3 | [P: (1415.6, 382.8), S: (331.2, 43.8)] | true | true
+@TextureRect@75 | [P: (1415.6, 201.6), S: (331.2, 112.5)] | true | true
+PartySheet0 | [P: (253.1, 439.1), S: (331.2, 390.6)] | true | true
+PartySheet1 | [P: (640.6, 439.1), S: (331.2, 354.7)] | true | true
+PartySheet2 | [P: (1028.1, 439.1), S: (331.2, 354.7)] | true | true
+PartySheet3 | [P: (1415.6, 439.1), S: (331.2, 354.7)] | true | true
+Captain (copy label) | [P: (0.0, 0.0), S: (140.0, 28.0)] | true | true
+Pathfinder (copy label) | [P: (144.0, 0.0), S: (140.0, 28.0)] | true | true
+Lorekeeper (copy label) | [P: (288.0, 0.0), S: (140.0, 28.0)] | true | true
+Vaultwarden (copy label) | [P: (432.0, 0.0), S: (140.0, 28.0)] | true | true
+Overlaps: 0

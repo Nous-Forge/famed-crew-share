@@ -1,0 +1,7 @@
+F1 expect G-01: CAUGHT | G-01 2 1 overlapping pair(s): @Label@8 x @Button@89 (4704 px2)
+F2 expect G-02: CAUGHT | G-02 2 1 element(s) do not fit their text box: Elf
+F3 expect G-03: CAUGHT | G-03 1 1 element(s) outside the screen: Elf
+F4 expect G-01: CAUGHT | G-01 2 1 overlapping pair(s): Dwarf x Man (18240 px2)
+F5 expect G-05: CAUGHT | G-01 2 1 overlapping pair(s): Chat log x Ogre intent (28800 px2); G-05 1 boss intent x log overlap 28800 px2
+CAUGHT 5/5
+BASELINE (unmodified input): 0 of 90 rule-screen rows under target

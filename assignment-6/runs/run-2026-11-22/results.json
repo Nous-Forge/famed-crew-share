@@ -1,0 +1,857 @@
+{
+  "input": "input/rects.txt",
+  "dropped": [],
+  "rows": [
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "N-01",
+      "score": 1,
+      "reason": "0 of 4 seat names found in element names: none",
+      "meets_target": false
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "N-01",
+      "score": 1,
+      "reason": "0 of 4 seat names found in element names: none",
+      "meets_target": false
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "N-01",
+      "score": 1,
+      "reason": "0 of 4 seat names found in element names: none",
+      "meets_target": false
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "A-01",
+      "score": null,
+      "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "A-02",
+      "score": null,
+      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "capture 1280x720_fight",
+      "rule": "A-01",
+      "score": 5,
+      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "capture 1280x720_fight",
+      "rule": "A-02",
+      "score": 5,
+      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "capture 1280x720_fight",
+      "rule": "N-01",
+      "score": null,
+      "reason": "NEEDS TEXT: no element names",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "capture 1280x720_fight",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "capture 1280x720_fight",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "capture 1920x1080_fight",
+      "rule": "A-01",
+      "score": 5,
+      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "capture 1920x1080_fight",
+      "rule": "A-02",
+      "score": 5,
+      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "capture 1920x1080_fight",
+      "rule": "N-01",
+      "score": null,
+      "reason": "NEEDS TEXT: no element names",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "capture 1920x1080_fight",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "capture 1920x1080_fight",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "720x1280",
+      "title": "capture 720x1280_fight",
+      "rule": "A-01",
+      "score": 5,
+      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)",
+      "meets_target": true
+    },
+    {
+      "size": "720x1280",
+      "title": "capture 720x1280_fight",
+      "rule": "A-02",
+      "score": 5,
+      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)",
+      "meets_target": true
+    },
+    {
+      "size": "720x1280",
+      "title": "capture 720x1280_fight",
+      "rule": "N-01",
+      "score": null,
+      "reason": "NEEDS TEXT: no element names",
+      "meets_target": null
+    },
+    {
+      "size": "720x1280",
+      "title": "capture 720x1280_fight",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "720x1280",
+      "title": "capture 720x1280_fight",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "under_target": 12
+    },
+    {
+      "round": 2,
+      "under_target": 3
+    }
+  ],
+  "refined_rects": "runs/run-2026-11-22/refined_rects.txt"
+}

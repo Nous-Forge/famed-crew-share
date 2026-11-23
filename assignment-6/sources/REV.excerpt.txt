@@ -1,0 +1,12 @@
+EXCERPT of: GDD v8 review text (Assignment 4 GDD)  (source key REV in style_rules.json)
+This public file holds only the passages that style_rules.json quotes, each under its section name.
+The full file stays private. On my PC the Generator checks the same quotes against the full file.
+
+[Pixel and text table, row W3]
+Readable cards, intent and motion
+
+[Semantic colour family table]
+Core Combat | E8000D
+
+[Look, first paragraph]
+vintage black and white
