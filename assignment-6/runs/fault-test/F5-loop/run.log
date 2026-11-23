@@ -1,0 +1,438 @@
+LOOP start: 9 screen(s) from runs/fault-test/F5.txt; max rounds 5
+--- ROUND 1 ---
+ROUND 1 GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found
+ROUND 1 GENERATE keep G-02 (DD: section 13, Board and log) quote found
+ROUND 1 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
+ROUND 1 GENERATE keep G-04 (DD: section 13, Board and log) quote found
+ROUND 1 GENERATE keep G-05 (DD: section 13, Board and log) quote found
+ROUND 1 GENERATE keep N-01 (DD: section 1, roles) quote found
+ROUND 1 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
+ROUND 1 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 1 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 1 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
+ROUND 1 EVAL 1280x720 Choose your race | G-01 | score 2 | below target | 1 overlapping pair(s): Chat log x Ogre intent (28800 px2)
+ROUND 1 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 1280x720 Choose your race | G-04 | score 5 | meets target | Chat log centre in right half: True; inside: True
+ROUND 1 EVAL 1280x720 Choose your race | G-05 | score 1 | below target | boss intent x log overlap 28800 px2
+ROUND 1 EVAL 1280x720 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 1 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 1280x720 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 1280x720 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 1 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 1280x720 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 1280x720 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 1280x720 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 1 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 1920x1080 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 1920x1080 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 1920x1080 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 1 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 1920x1080 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 1920x1080 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 1 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 1920x1080 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 1920x1080 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 1920x1080 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 1 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 2000x1125 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 2000x1125 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 2000x1125 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 1 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 2000x1125 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 2000x1125 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 1 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 EVAL 2000x1125 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 1 EVAL 2000x1125 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 1 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 1 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 1 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 1 EVAL 2000x1125 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 1 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 1 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 1 RESULT: 8 of 72 row(s) under target (score below 4)
+ROUND 1 REFINE 1280x720 Choose your race: moved Ogre intent down 120px to clear Chat log
+ROUND 1 REFINE 1280x720 Choose your race: moved Ogre intent down 40px to clear Chat log
+ROUND 1 REFINE 1280x720 Choose your race: clamped Ogre intent to (920,600)
+ROUND 1 REFINE COPY visible seat labels added to 1280x720 Choose your race (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 1280x720 This is your party (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 1920x1080 Choose your race (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 1920x1080 This is your party (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 2000x1125 Choose your race (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 2000x1125 This is your party (copy only, 140x28, free space, inside screen)
+--- ROUND 2 ---
+ROUND 2 GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found
+ROUND 2 GENERATE keep G-02 (DD: section 13, Board and log) quote found
+ROUND 2 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
+ROUND 2 GENERATE keep G-04 (DD: section 13, Board and log) quote found
+ROUND 2 GENERATE keep G-05 (DD: section 13, Board and log) quote found
+ROUND 2 GENERATE keep N-01 (DD: section 1, roles) quote found
+ROUND 2 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
+ROUND 2 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 2 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 2 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
+ROUND 2 EVAL 1280x720 Choose your race | G-01 | score 2 | below target | 1 overlapping pair(s): Chat log x Ogre intent (19200 px2)
+ROUND 2 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 1280x720 Choose your race | G-04 | score 5 | meets target | Chat log centre in right half: True; inside: True
+ROUND 2 EVAL 1280x720 Choose your race | G-05 | score 1 | below target | boss intent x log overlap 19200 px2
+ROUND 2 EVAL 1280x720 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 1280x720 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 1280x720 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 1280x720 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 1280x720 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 1280x720 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 1920x1080 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 1920x1080 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 1920x1080 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 1920x1080 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 1920x1080 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 1920x1080 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 1920x1080 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 1920x1080 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 2000x1125 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 2000x1125 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 2000x1125 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 2000x1125 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 2000x1125 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 EVAL 2000x1125 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 2 EVAL 2000x1125 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 2 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 2 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 2 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 2 EVAL 2000x1125 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 2 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 2 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 2 RESULT: 2 of 72 row(s) under target (score below 4)
+ROUND 2 REFINE 1280x720 Choose your race: moved Ogre intent down 80px to clear Chat log
+ROUND 2 REFINE 1280x720 Choose your race: clamped Ogre intent to (920,600)
+--- ROUND 3 ---
+ROUND 3 GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found
+ROUND 3 GENERATE keep G-02 (DD: section 13, Board and log) quote found
+ROUND 3 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
+ROUND 3 GENERATE keep G-04 (DD: section 13, Board and log) quote found
+ROUND 3 GENERATE keep G-05 (DD: section 13, Board and log) quote found
+ROUND 3 GENERATE keep N-01 (DD: section 1, roles) quote found
+ROUND 3 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
+ROUND 3 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 3 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 3 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
+ROUND 3 EVAL 1280x720 Choose your race | G-01 | score 2 | below target | 1 overlapping pair(s): Chat log x Ogre intent (19200 px2)
+ROUND 3 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 1280x720 Choose your race | G-04 | score 5 | meets target | Chat log centre in right half: True; inside: True
+ROUND 3 EVAL 1280x720 Choose your race | G-05 | score 1 | below target | boss intent x log overlap 19200 px2
+ROUND 3 EVAL 1280x720 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 1280x720 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 1280x720 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 1280x720 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 1280x720 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 1280x720 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 1920x1080 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 1920x1080 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 1920x1080 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 1920x1080 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 1920x1080 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 1920x1080 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 1920x1080 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 1920x1080 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 2000x1125 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 2000x1125 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 2000x1125 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 2000x1125 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 2000x1125 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 EVAL 2000x1125 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 3 EVAL 2000x1125 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 3 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 3 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 3 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 3 EVAL 2000x1125 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 3 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 3 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 3 RESULT: 2 of 72 row(s) under target (score below 4)
+ROUND 3 REFINE 1280x720 Choose your race: moved Ogre intent down 80px to clear Chat log
+ROUND 3 REFINE 1280x720 Choose your race: clamped Ogre intent to (920,600)
+--- ROUND 4 ---
+ROUND 4 GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found
+ROUND 4 GENERATE keep G-02 (DD: section 13, Board and log) quote found
+ROUND 4 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
+ROUND 4 GENERATE keep G-04 (DD: section 13, Board and log) quote found
+ROUND 4 GENERATE keep G-05 (DD: section 13, Board and log) quote found
+ROUND 4 GENERATE keep N-01 (DD: section 1, roles) quote found
+ROUND 4 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
+ROUND 4 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 4 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 4 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
+ROUND 4 EVAL 1280x720 Choose your race | G-01 | score 2 | below target | 1 overlapping pair(s): Chat log x Ogre intent (19200 px2)
+ROUND 4 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 1280x720 Choose your race | G-04 | score 5 | meets target | Chat log centre in right half: True; inside: True
+ROUND 4 EVAL 1280x720 Choose your race | G-05 | score 1 | below target | boss intent x log overlap 19200 px2
+ROUND 4 EVAL 1280x720 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 1280x720 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 1280x720 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 1280x720 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 1280x720 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 1280x720 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 1920x1080 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 1920x1080 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 1920x1080 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 1920x1080 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 1920x1080 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 1920x1080 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 1920x1080 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 1920x1080 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 2000x1125 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 2000x1125 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 2000x1125 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 2000x1125 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 2000x1125 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 EVAL 2000x1125 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 4 EVAL 2000x1125 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 4 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 4 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 4 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 4 EVAL 2000x1125 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 4 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 4 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 4 RESULT: 2 of 72 row(s) under target (score below 4)
+ROUND 4 REFINE 1280x720 Choose your race: moved Ogre intent down 80px to clear Chat log
+ROUND 4 REFINE 1280x720 Choose your race: clamped Ogre intent to (920,600)
+--- ROUND 5 ---
+ROUND 5 GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found
+ROUND 5 GENERATE keep G-02 (DD: section 13, Board and log) quote found
+ROUND 5 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
+ROUND 5 GENERATE keep G-04 (DD: section 13, Board and log) quote found
+ROUND 5 GENERATE keep G-05 (DD: section 13, Board and log) quote found
+ROUND 5 GENERATE keep N-01 (DD: section 1, roles) quote found
+ROUND 5 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
+ROUND 5 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
+ROUND 5 GENERATE keep N-VOICE (REV: Crew voice lines) quote found
+ROUND 5 GENERATE keep N-NOINVENT (REV: Crew voice lines) quote found
+ROUND 5 EVAL 1280x720 Choose your race | G-01 | score 2 | below target | 1 overlapping pair(s): Chat log x Ogre intent (19200 px2)
+ROUND 5 EVAL 1280x720 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 1280x720 Choose your race | G-04 | score 5 | meets target | Chat log centre in right half: True; inside: True
+ROUND 5 EVAL 1280x720 Choose your race | G-05 | score 1 | below target | boss intent x log overlap 19200 px2
+ROUND 5 EVAL 1280x720 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 1280x720 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 1280x720 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 1280x720 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 1280x720 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 1280x720 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 1920x1080 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 1920x1080 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 1920x1080 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 1920x1080 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 1920x1080 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 1920x1080 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 1920x1080 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 1920x1080 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 2000x1125 Choose your race | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 2000x1125 Choose your race | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 2000x1125 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 2000x1125 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 2000x1125 Choose your class | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 EVAL 2000x1125 This is your party | G-01 | score 5 | meets target | 0 overlapping pair(s)
+ROUND 5 EVAL 2000x1125 This is your party | G-02 | score 5 | meets target | 0 element(s) do not fit their text box
+ROUND 5 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 element(s) outside the screen
+ROUND 5 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
+ROUND 5 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
+ROUND 5 EVAL 2000x1125 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
+ROUND 5 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
+ROUND 5 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
+ROUND 5 RESULT: 2 of 72 row(s) under target (score below 4)
+ROUND 5 REFINE 1280x720 Choose your race: moved Ogre intent down 80px to clear Chat log
+ROUND 5 REFINE 1280x720 Choose your race: clamped Ogre intent to (920,600)

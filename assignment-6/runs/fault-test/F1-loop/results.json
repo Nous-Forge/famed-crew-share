@@ -1,0 +1,593 @@
+{
+  "input": "runs/fault-test/F1.txt",
+  "dropped": [],
+  "rows": [
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your race",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "Choose your class",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1280x720",
+      "title": "This is your party",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your race",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "Choose your class",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "1920x1080",
+      "title": "This is your party",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your race",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "Choose your class",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-01",
+      "score": 5,
+      "reason": "0 overlapping pair(s)",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-02",
+      "score": 5,
+      "reason": "0 element(s) do not fit their text box",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-03",
+      "score": 5,
+      "reason": "0 element(s) outside the screen",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-04",
+      "score": null,
+      "reason": "not measured: no element named 'log' on this screen",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "G-05",
+      "score": null,
+      "reason": "not measured: needs an element named 'intent' or 'ogre' and one named 'log'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "N-01",
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "N-02",
+      "score": null,
+      "reason": "not measured: no element named 'board'",
+      "meets_target": null
+    },
+    {
+      "size": "2000x1125",
+      "title": "This is your party",
+      "rule": "N-03",
+      "score": null,
+      "reason": "GENERATOR CHECK: name checked in the source, not scored on game output",
+      "meets_target": null
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "under_target": 7
+    },
+    {
+      "round": 2,
+      "under_target": 0
+    }
+  ],
+  "refined_rects": "runs/fault-test/F1-loop/refined_rects.txt"
+}
