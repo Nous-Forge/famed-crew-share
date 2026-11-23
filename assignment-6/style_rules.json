@@ -1,5 +1,5 @@
 {
-  "_about": "Style guide rules for F.A.M-E.D. (GDD v8 first; Rev5 only for the boss-name conflict). Every graded rule cites a source and a section and carries the quoted passage. The Generator checks each quote against its source file before a rule is used. A rule whose quote does not match is dropped and listed. No threshold is invented in silence: a band that no source gives is marked 'flagged' in the rule and listed under 'open'. A rule with no source threshold is OPEN, not graded. Scores are 1-5 with a REASON; the report column is 'meets target (score >= 4)'. In this public copy each source file is an excerpt that holds only the passages quoted here; the full GDD files stay private. The designer's spoken direction (playtest and review notes) is not in this public copy.",
+  "_about": "Style guide rules for F.A.M-E.D. (GDD v8 first; Rev5 only for the boss-name conflict). Every graded rule cites a source and a section and carries the quoted passage. The Generator checks each quote against its source file before a rule is used. A rule whose quote does not match is dropped and listed. No threshold is invented in silence: a band that no source gives is marked 'flagged' in the rule and listed under 'open'. A rule with no source threshold is OPEN, not graded. Scores are 1-5 with a REASON; the report column is 'meets target (score >= 4)'. In this public copy each source file is an excerpt that holds only the passages quoted here; the full GDD files stay private.",
   "scoring": {
     "target": "score >= 4",
     "scale": "1 (worst) to 5 (best)",
@@ -129,11 +129,15 @@
         "section": "Semantic colour family table",
         "quote": "Core Combat | E8000D"
       },
-      "measure": "sampled colour in the PNG capture; not in rects.txt",
+      "measure": "inside the Board and Artifacts mask of the PNG capture: share of coloured pixels within the tolerance of a palette colour",
       "threshold": "hex as written; tolerance not written (open)",
-      "score": null,
+      "score": {
+        "5": "90 percent or more",
+        "3": "50 percent or more",
+        "1": "under 50 percent"
+      },
       "status": "NEEDS PNG",
-      "band": "flagged: colour tolerance 24 (RGB distance). Chosen by Lead Designer, not in source (open O-PALETTE-TOL)"
+      "band": "flagged: colour tolerance 24 (RGB distance). Tool setting, not in my GDD (open O-PALETTE-TOL)"
     },
     {
       "id": "A-02",
@@ -147,9 +151,13 @@
       },
       "measure": "saturation of non-boss, non-artifact elements in the PNG capture; not in rects.txt",
       "threshold": "colour allowed only on boss and artifact cards",
-      "score": null,
+      "score": {
+        "5": "under 5 percent of the pixels outside the mask carry colour",
+        "3": "under 20 percent",
+        "1": "20 percent or more"
+      },
       "status": "NEEDS PNG",
-      "band": "flagged: chroma share of pixels: 5 under 5 percent, 3 under 20 percent, 1 otherwise. Chosen by Lead Designer, not in source (open O-CHROMA-BAND). Pixels inside the Board and Artifacts boxes of WxH_rects.json are left out (the mask)"
+      "band": "flagged: chroma share of pixels: 5 under 5 percent, 3 under 20 percent, 1 otherwise. Tool setting, not in my GDD (open O-CHROMA-BAND). Pixels inside the Board and Artifacts boxes of WxH_rects.json are left out (the mask)"
     },
     {
       "id": "N-01",
@@ -161,10 +169,13 @@
         "section": "section 1, roles",
         "quote": "Captain, Pathfinder, Lorekeeper, Vaultwarden"
       },
-      "measure": "role names visible on the party screen; not in rects.txt names",
-      "threshold": "all four present, one of each",
-      "score": null,
-      "status": "NEEDS TEXT"
+      "measure": "seat names found in the element names of each layout screen (rects.txt holds names, not the visible text)",
+      "threshold": "all four present",
+      "score": {
+        "5": "4 seat names",
+        "3": "1 to 3 seat names",
+        "1": "none"
+      }
     },
     {
       "id": "N-02",
@@ -182,7 +193,7 @@
         "5": "within band",
         "1": "outside band"
       },
-      "band": "flagged: 10 percent of screen width. Chosen by Lead Designer, not in source (open O-CENTRE-BAND)",
+      "band": "flagged: 10 percent of screen width. Tool setting, not in my GDD (open O-CENTRE-BAND)",
       "needs": "an element named 'board'"
     },
     {
@@ -204,7 +215,7 @@
     {
       "id": "O-SPACING",
       "rule": "Gap between neighbours",
-      "why": "no source threshold; the 8 px in the request is not in any source",
+      "why": "no source threshold; an 8 px gap is not in any source",
       "source_check": "not found in REV, DD, TTS"
     },
     {

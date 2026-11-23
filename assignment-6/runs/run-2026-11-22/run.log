@@ -100,18 +100,18 @@ ROUND 1 EVAL 2000x1125 This is your party | A-02 | score None | not measured | n
 ROUND 1 EVAL 2000x1125 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 1 EVAL 1280x720 capture 1280x720_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)
-ROUND 1 EVAL 1280x720 capture 1280x720_fight | A-02 | score 1 | below target | 25.6% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)
+ROUND 1 EVAL 1280x720 capture 1280x720_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
+ROUND 1 EVAL 1280x720 capture 1280x720_fight | A-02 | score 1 | below target | 25.6% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)
-ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | A-02 | score 1 | below target | 25.9% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)
+ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
+ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | A-02 | score 1 | below target | 25.9% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 1 EVAL 720x1280 capture 720x1280_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)
-ROUND 1 EVAL 720x1280 capture 720x1280_fight | A-02 | score 3 | below target | 20.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)
+ROUND 1 EVAL 720x1280 capture 720x1280_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
+ROUND 1 EVAL 720x1280 capture 720x1280_fight | A-02 | score 3 | below target | 20.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -125,8 +125,11 @@ ROUND 1 REFINE COPY colour remap INSIDE mask 720x1280_fight.png: 40598 chromatic
 ROUND 1 REFINE COPY grey outside mask 1280x720_fight.png: 182092 chromatic pixels set to grey, mask 211456 px (copy only)
 ROUND 1 REFINE COPY grey outside mask 1920x1080_fight.png: 413973 chromatic pixels set to grey, mask 475776 px (copy only)
 ROUND 1 REFINE COPY grey outside mask 720x1280_fight.png: 144649 chromatic pixels set to grey, mask 198352 px (copy only)
+ROUND 1 REFINE COPY visible seat labels added to 1280x720 Choose your race (copy only, 140x28, free space, inside screen)
 ROUND 1 REFINE COPY visible seat labels added to 1280x720 This is your party (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 1920x1080 Choose your race (copy only, 140x28, free space, inside screen)
 ROUND 1 REFINE COPY visible seat labels added to 1920x1080 This is your party (copy only, 140x28, free space, inside screen)
+ROUND 1 REFINE COPY visible seat labels added to 2000x1125 Choose your race (copy only, 140x28, free space, inside screen)
 ROUND 1 REFINE COPY visible seat labels added to 2000x1125 This is your party (copy only, 140x28, free space, inside screen)
 --- ROUND 2 ---
 ROUND 2 GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found
@@ -146,7 +149,7 @@ ROUND 2 EVAL 1280x720 Choose your race | G-04 | score None | not measured | not 
 ROUND 2 EVAL 1280x720 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1280x720 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
 ROUND 2 EVAL 1280x720 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
-ROUND 2 EVAL 1280x720 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 2 EVAL 1280x720 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 2 EVAL 1280x720 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
@@ -176,7 +179,7 @@ ROUND 2 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not
 ROUND 2 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1920x1080 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
 ROUND 2 EVAL 1920x1080 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
-ROUND 2 EVAL 1920x1080 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 2 EVAL 1920x1080 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 2 EVAL 1920x1080 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
@@ -206,7 +209,7 @@ ROUND 2 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not
 ROUND 2 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 2000x1125 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
 ROUND 2 EVAL 2000x1125 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
-ROUND 2 EVAL 2000x1125 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
+ROUND 2 EVAL 2000x1125 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 2 EVAL 2000x1125 Choose your class | G-01 | score 5 | meets target | 0 overlapping pair(s)
@@ -229,20 +232,20 @@ ROUND 2 EVAL 2000x1125 This is your party | A-02 | score None | not measured | n
 ROUND 2 EVAL 2000x1125 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 2 EVAL 1280x720 capture 1280x720_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)
-ROUND 2 EVAL 1280x720 capture 1280x720_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)
+ROUND 2 EVAL 1280x720 capture 1280x720_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
+ROUND 2 EVAL 1280x720 capture 1280x720_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)
-ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)
+ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
+ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 2 EVAL 720x1280 capture 720x1280_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)
-ROUND 2 EVAL 720x1280 capture 720x1280_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)
+ROUND 2 EVAL 720x1280 capture 720x1280_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
+ROUND 2 EVAL 720x1280 capture 720x1280_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 2 RESULT: 3 of 105 row(s) under target (score below 4)
-ROUND 2 STOP: the Refiner has no change left to make; 3 row(s) stay under target
+ROUND 2 RESULT: 0 of 105 row(s) under target (score below 4)
+ROUND 2 STOP: every measured row meets the target

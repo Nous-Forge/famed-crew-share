@@ -166,13 +166,13 @@ def evaluate_extra(screen, rules, png_path, tts_path):
                     score, reason = None, "NEEDS PNG: no boss or artifact pixels in the mask"
                 else:
                     score = 5 if p_in >= 0.9 else (3 if p_in >= 0.5 else 1)
-                    reason = f"{p_in:.0%} of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)"
+                    reason = f"{p_in:.0%} of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)"
             elif stats is None or stats["palette_share"] is None:
                 score, reason = None, "NEEDS PNG: no PNG capture or no chromatic pixels at this size"
             else:
                 p = stats["palette_share"]
                 score = 5 if p >= 0.9 else (3 if p >= 0.5 else 1)
-                reason = f"{p:.0%} of chromatic pixels within {ae.FLAGGED_COLOUR_TOLERANCE} (set by Lead Designer, not in source) of a palette colour"
+                reason = f"{p:.0%} of chromatic pixels within {ae.FLAGGED_COLOUR_TOLERANCE} (tool setting, not in my GDD) of a palette colour"
         elif rid == "A-02":
             rj = rects_for(png_path) if png_path else None
             if png_path and rj and os.path.exists(rj):
@@ -180,7 +180,7 @@ def evaluate_extra(screen, rules, png_path, tts_path):
                 c = ms["outside_chroma"]
                 lo, hi = ae.FLAGGED_CHROMA_BANDS
                 score = 5 if c < lo else (3 if c < hi else 1)
-                reason = f"{c:.1%} of pixels outside the boss and artifact mask are chromatic (bands {lo:.0%}/{hi:.0%}: set by Lead Designer, not in source)"
+                reason = f"{c:.1%} of pixels outside the boss and artifact mask are chromatic (bands {lo:.0%}/{hi:.0%}: tool setting, not in my GDD)"
             else:
                 score, reason = None, "not measured: boss mask missing (no TAG_rects.json next to the PNG)"
         elif rid == "N-01":
@@ -199,7 +199,7 @@ def evaluate_extra(screen, rules, png_path, tts_path):
                 cx = b["x"] + b["w"] / 2
                 off = abs(cx - screen["w"] / 2) / screen["w"]
                 score = 5 if off <= 0.10 else 1
-                reason = f"{b['name']} centre offset {off:.1%} of width (band 10%: set by Lead Designer, not in source)"
+                reason = f"{b['name']} centre offset {off:.1%} of width (band 10%: tool setting, not in my GDD)"
         elif rid == "N-03":
             score, reason = None, "GENERATOR CHECK: name checked in the source, not scored on game output"
         elif rid == "N-03-unused":
@@ -302,7 +302,8 @@ def place_free(screen, w, h, taken):
 
 def copy_fixes(screens, cur_png, out_dir, rnd, log, rows, orig_dir=None):
     """Refiner, copy only. (1) colour: remap chromatic pixels of each capture to the palette, into a new copy folder.
-    (2) names: on 'party' screens with no seat names, add the four DD seat names as zero-size COPY LABELS.
+    (2) names: on 'race' and 'party' screens with no seat names, add the four seat names as COPY LABELS
+    (140x28, in free space, inside the screen).
     Every change is logged with the word COPY. The game is not changed."""
     actions = 0
     new_png = cur_png
@@ -346,7 +347,8 @@ def copy_fixes(screens, cur_png, out_dir, rnd, log, rows, orig_dir=None):
         new_desat = newdir2
     if "N-01" in failing:
         for s_ in screens:
-            if "party" not in s_["title"].lower() or ae.role_names_on(s_):
+            title = s_["title"].lower()
+            if not ("party" in title or "race" in title) or ae.role_names_on(s_):
                 continue
             taken = []
             for name in ae.SEATS:

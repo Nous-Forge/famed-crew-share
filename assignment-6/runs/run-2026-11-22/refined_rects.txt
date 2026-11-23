@@ -5,6 +5,10 @@ Element | Screen rect | Inside | Text fits
 Dwarf | [P: (395.0, 270.0), S: (120.0, 152.0)] | true | true
 Man | [P: (579.0, 270.0), S: (120.0, 152.0)] | true | true
 Elf | [P: (763.0, 270.0), S: (120.0, 152.0)] | true | true
+Captain (copy label) | [P: (0.0, 0.0), S: (140.0, 28.0)] | true | true
+Pathfinder (copy label) | [P: (144.0, 0.0), S: (140.0, 28.0)] | true | true
+Lorekeeper (copy label) | [P: (288.0, 0.0), S: (140.0, 28.0)] | true | true
+Vaultwarden (copy label) | [P: (432.0, 0.0), S: (140.0, 28.0)] | true | true
 Overlaps: 0
 
 1280 x 720 | Choose your class
@@ -53,6 +57,10 @@ Element | Screen rect | Inside | Text fits
 Dwarf | [P: (592.5, 405.0), S: (180.0, 228.0)] | true | true
 Man | [P: (868.5, 405.0), S: (180.0, 228.0)] | true | true
 Elf | [P: (1144.5, 405.0), S: (180.0, 228.0)] | true | true
+Captain (copy label) | [P: (0.0, 0.0), S: (140.0, 28.0)] | true | true
+Pathfinder (copy label) | [P: (144.0, 0.0), S: (140.0, 28.0)] | true | true
+Lorekeeper (copy label) | [P: (288.0, 0.0), S: (140.0, 28.0)] | true | true
+Vaultwarden (copy label) | [P: (432.0, 0.0), S: (140.0, 28.0)] | true | true
 Overlaps: 0
 
 1920 x 1080 | Choose your class
@@ -101,6 +109,10 @@ Element | Screen rect | Inside | Text fits
 Dwarf | [P: (617.2, 421.9), S: (187.5, 237.5)] | true | true
 Man | [P: (904.7, 421.9), S: (187.5, 237.5)] | true | true
 Elf | [P: (1192.2, 421.9), S: (187.5, 237.5)] | true | true
+Captain (copy label) | [P: (0.0, 0.0), S: (140.0, 28.0)] | true | true
+Pathfinder (copy label) | [P: (144.0, 0.0), S: (140.0, 28.0)] | true | true
+Lorekeeper (copy label) | [P: (288.0, 0.0), S: (140.0, 28.0)] | true | true
+Vaultwarden (copy label) | [P: (432.0, 0.0), S: (140.0, 28.0)] | true | true
 Overlaps: 0
 
 2000 x 1125 | Choose your class

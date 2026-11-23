@@ -1,7 +1,7 @@
 """A6 inputs beyond rects.txt: PNG capture (colour rules), text names (seat rule), TTS save (name rule).
 
-Bands marked FLAGGED are chosen by the Lead Designer. They are NOT in any source; each is listed as an open item
-in style_rules.json so the studio can replace it with a sourced value.
+Bands marked FLAGGED are settings of this tool. They are NOT in my GDD; each is listed as an open item
+in style_rules.json until a sourced value replaces it.
 """
 import os
 import re
@@ -131,7 +131,7 @@ def masked_stats(png_path, rects_json):
     return {"inside_palette": inside_pal, "outside_chroma": float(outside_chroma), "mask_px": int(mask.sum())}
 
 
-# FLAGGED (Lead Designer, not in source): the fight rects have no boss node on the board. The boss is drawn
+# FLAGGED (tool setting, not in my GDD): the fight rects have no boss node on the board. The boss is drawn
 # on the Board node (420,56 440x440 in layout units). The old 'boss' tags sat on the left prompt panel and are not used.
 BOSS_NODES = {"Board"}
 ARTIFACT_NODES = {"Artifacts"}

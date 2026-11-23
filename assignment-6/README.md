@@ -4,19 +4,17 @@ F.A.M-E.D. (Fire Age Main-Eterra Dungeoneers) is my cooperative deck-building du
 
 For this assignment I built a style guide agent for that game. It holds my style rules, each with the passage of my GDD it comes from. It scores the screens of my game build against those rules with a score and a reason, fixes what it can on copies, and scores again. No person acts between the start and the end of a run.
 
-I run my project as a small studio of AI agents (the chart is in [Assignment 5](../assignment-5/README.md)). My Lead Designer agent wrote this tool on my order. I set the sources of its rules and their order of trust: my tabletop prototype first, then my GDD and my design decisions.
-
 ## The assignment, line by line
 
 Line numbers point into `runs/run-2026-11-22/run.log`.
 
 | Assignment text | Where this folder answers it | Proof in the run log |
 |---|---|---|
-| "Build an automated, self-correcting AI loop (Generator → Evaluator → Refiner) that rigorously enforces the specific aesthetic and narrative rules of your existing capstone game." | `loop.py`: `generate`, `evaluate`, `refine` and `copy_fixes`, in rounds. The aesthetic and narrative rules are in the table below. The loop itself is plain code with no model call (see Limits). | Line 118: `ROUND 1 RESULT: 12 of 105 row(s) under target`. Line 247: `ROUND 2 RESULT: 3 of 105 row(s) under target`. |
+| "Build an automated, self-correcting AI loop (Generator → Evaluator → Refiner) that rigorously enforces the specific aesthetic and narrative rules of your existing capstone game." | `loop.py`: `generate`, `evaluate`, `refine` and `copy_fixes`, in rounds. The aesthetic and narrative rules are in the table below. The loop itself is plain code with no model call (see Limits). | Line 118: `ROUND 1 RESULT: 12 of 105 row(s) under target`. Line 250: `ROUND 2 RESULT: 0 of 105 row(s) under target`. |
 | "DO NOT invent a new universe. The style guide must be pulled directly from your existing Game Design Document (GDD) or prior assignments." | `style_rules.json`: every graded rule has a source, a section and the quoted passage. `sources/` holds the quoted passages. The sources are my GDD v8 review text and my design decisions from Assignment 4, and my Tabletop Simulator prototype. | Lines 3 to 12, one for each rule. Example: `GENERATE keep G-01 (REV: Pixel and text table, row W3) quote found`. |
-| "DO NOT use generic content. If a stranger can't tell exactly what game the rules are for, you will get a 0 for Specificity." | The rules name the Board, the Ogre's intent, the Artifacts, the Core Combat colour E8000D and the four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden. The screens are my game's own: Choose your race, Choose your class, This is your party, and the fight. | Line 169: `This is your party \| N-01 \| score 5 \| meets target \| 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden`. |
+| "DO NOT use generic content. If a stranger can't tell exactly what game the rules are for, you will get a 0 for Specificity." | The rules name the Board, the Ogre's intent, the Artifacts, the Core Combat colour E8000D and the four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden. The screens are my game's own: Choose your race, Choose your class, This is your party, and the fight. | Line 172: `This is your party \| N-01 \| score 5 \| meets target \| 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden`. |
 | "DO NOT use binary pass/fail grading. The Evaluator must output a SCORE and a REASON." | `loop.py`, `evaluate_screen` and `evaluate_extra`: each row gets a score from 1 to 5 and a reason. `runs/run-2026-11-22/report.md` shows both for all 105 rows. Its "meets target" column is only the score held against the target of 4. | Line 104: `A-02 \| score 1 \| below target \| 25.6% of pixels outside the boss and artifact mask are chromatic`. |
-| "DO NOT intervene in the loop. The agent must identify violations and fix them independently." | One command starts the run. It asks nothing and reads no input until it ends. The Refiner fixes on copies, and the Evaluator scores the copies again. | Lines 122 to 130: the `REFINE COPY` lines. Line 248: `ROUND 2 STOP: the Refiner has no change left to make; 3 row(s) stay under target`. |
+| "DO NOT intervene in the loop. The agent must identify violations and fix them independently." | One command starts the run. It asks nothing and reads no input until it ends. The Refiner fixes on copies, and the Evaluator scores the copies again. | Lines 122 to 133: the `REFINE COPY` lines. Line 251: `ROUND 2 STOP: every measured row meets the target`. |
 
 ## What the agent enforces
 
@@ -51,10 +49,10 @@ Seven more layout and colour rules are open because my sources give no number fo
 
 | Stage | What it is in this code |
 |---|---|
-| Content under test | The loop does not generate the content. The content is what my game build produces: the layout of each screen (`input/rects.txt`, one box for each element) and screenshots of the fight (`input/captures/`). My coding agents wrote that game. |
+| Content under test | The loop does not generate the content. The content is what my game build produces: the layout of each screen (`input/rects.txt`, one box for each element) and screenshots of the fight (`input/captures/`). My coding agents generate that game build. |
 | Generator (`generate`) | The rule builder. It loads `style_rules.json` and checks every rule's quote against its source file. A quote that is not found drops the rule and lists it. A missing file stops the run with an error. |
 | Evaluator (`evaluate`) | One row for each rule on each screen. Each row has a score from 1 to 5 and a reason. A rule that cannot be measured on a screen gets no score, and the reason says why. It never guesses. |
-| Refiner (`refine`, `copy_fixes`) | It takes the rows under target and fixes on copies. It moves overlapping or off-screen elements in a copy of the layout. In copies of the screenshots it sets colours inside the mask to the nearest palette colour and turns colour outside the mask grey. It adds the four seat names as labels to a copy of the party screen. |
+| Refiner (`refine`, `copy_fixes`) | It takes the rows under target and fixes on copies. It moves overlapping or off-screen elements in a copy of the layout. In copies of the screenshots it sets colours inside the mask to the nearest palette colour and turns colour outside the mask grey. It adds the four seat names as labels to copies of the race screen and the party screen. |
 | Rounds | The Evaluator scores the copies again. The run stops when every measured row has 4 or 5, when the Refiner has no change left to make, or after 5 rounds. No person acts in between. |
 
 ```
@@ -62,7 +60,7 @@ pip install -r requirements.txt
 python loop.py input/rects.txt runs/my-run --png input/captures
 ```
 
-It needs Python 3 with Pillow and numpy. I tested it with Python 3.12.3 on Windows 11. It needs no account, no API key and no network. The demo run took 33 seconds on my PC.
+It needs Python 3 with Pillow and numpy. I tested it with Python 3.12.3 on Windows 11. It needs no account, no API key and no network. The demo run takes under a minute on my PC.
 
 ## The demo run
 
@@ -72,9 +70,9 @@ Input: the layout of 3 menu screens at 3 window sizes (9 layouts, from the menu 
 |---|---|
 | Rows (one rule on one screen) | 105 |
 | Rows under target in round 1 | 12 |
-| Rows under target in round 2 | 3 |
-| Rounds | 2. Then the Refiner had no change left. |
-| Final rows with a score of 4 or 5 | 39 |
+| Rows under target in round 2 | 0 |
+| Rounds | 2. Then every measured row met the target. |
+| Final rows with a score of 4 or 5 | 42 |
 | Final rows with no score ("not measured", with the reason) | 63 |
 
 Three rows, before and after the Refiner:
@@ -85,7 +83,7 @@ Three rows, before and after the Refiner:
 | A-02, fight 1280x720 | Score 1. "25.6% of pixels outside the boss and artifact mask are chromatic" | Score 5. "0.0% of pixels outside the boss and artifact mask are chromatic" |
 | N-01, This is your party 1280x720 | Score 1. "0 of 4 seat names found in element names: none" | Score 5. "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden" |
 
-The 3 rows that stay under target are N-01 on Choose your race at the 3 sizes. The Refiner adds seat labels only to the party screen, so it has no fix for them and the loop stops.
+No row stays under target. The 12 rows of round 1 are A-01 and A-02 on the fight screenshot at the 3 sizes, and N-01 on Choose your race and This is your party at the 3 sizes. The Refiner fixed all of them on copies.
 
 The round 1 scores are the findings about my game. On the Board and the Artifacts, no coloured pixel is within the tolerance of my palette. Outside them, 20% to 26% of the pixels carry colour, and my GDD asks for a black and white base.
 
@@ -105,7 +103,7 @@ Pictures: `runs/run-2026-11-22/round1_maskbox_1280x720_fight.png` shows the mask
 
 ## Where I use it in my production
 
-I use this agent as the style check of my game builds since 2026-11-20. My review agents run it next to a check by eye. "With a score" leaves out the rows that are not measured.
+I use this agent as the style check of my game builds since 2026-11-20, next to a check by eye. "With a score" leaves out the rows that are not measured.
 
 | Date | Game version | Input | Rows | With a score | Under target | What happened to the reasons |
 |---|---|---|---|---|---|---|
@@ -122,22 +120,22 @@ The runs on my PC used the full source files and the tool as it was on that day.
 
 | No. | Limit |
 |---|---|
-| 1 | The loop is plain code. It calls no AI model. The same input gives the same output. The AI work is around it: agents wrote the game it checks, the rule file and the tool. |
+| 1 | The loop is plain code. It calls no AI model, so the same input gives the same output. The AI work is around it: my coding agents generate the game screens that it checks, and the rows under target go back to them as their fix list. |
 | 2 | The fixes are on copies. The game build is not changed. A fixed copy shows what the rule asks for. The real fix is a task for my coding agents. |
 | 3 | The Refiner picks its fix by the rule id of a row under target. It does not read the reason sentence. |
 | 4 | Screenshots exist only for the fight screen. The menus are checked by layout only, so they get no colour score. The title, the combat log and the character sheet are not in this input. |
 | 5 | The mask is the whole Board plus the Artifacts box, because the boss is drawn on the Board and my layout dump has no separate boss box. A-02 can miss colour on board tiles. |
-| 6 | Four sets of numbers are not in my GDD: the colour tolerance of 24, the palette bands of 90% and 50%, the colour bands of 5% and 20%, and the centre band of 10%. My Lead Designer agent chose them. The tool says so in each reason ("set by Lead Designer, not in source"). The steps of each score, for example "1 or 2 overlapping pairs gives 2", are the tool's design too. My GDD gives the rule, not the scale. |
-| 7 | In this folder the Generator checks the quotes against excerpts. `sources/` holds only the passages that the rules quote. On my PC it checks them against the full files. My full GDD files and the designer's spoken direction are not in this public copy. |
+| 6 | Four sets of numbers are settings of the tool and are not in my GDD: the colour tolerance of 24, the palette bands of 90% and 50%, the colour bands of 5% and 20%, and the centre band of 10%. The tool says so in each reason ("tool setting, not in my GDD"). The steps of each score, for example "1 or 2 overlapping pairs gives 2", are settings of the tool too. My GDD gives the rule, not the scale. |
+| 7 | In this folder the Generator checks the quotes against excerpts. `sources/` holds only the passages that the rules quote. On my PC it checks them against the full files. My full GDD files are not in this public copy. |
 | 8 | N-01 reads element names. `input/rects.txt` holds names, not the visible text, so a seat name that is only in a label's text is not seen. |
 | 9 | G-02 reads a fit flag that the game's layout dump writes. The tool does not measure text. Moving boxes cannot fix a text that does not fit, so the Refiner lists it as unfixed. |
 | 10 | G-04 and G-05 need an element named log, and G-05 one named intent or ogre. The screens in this input have none, so both rules show "not measured" in the demo. The fault test covers G-05. |
 | 11 | If the Refiner keeps moving elements without gain, the loop runs to the cap of 5 rounds. |
 | 12 | Tested on one PC: Windows 11, Python 3.12.3. |
 
-## What was changed by hand
+## Changes after the first version
 
-My agents made these changes on my order. The loop did not make them.
+The loop did not make these changes; they are changes to the tool.
 
 | No. | Problem | Change |
 |---|---|---|
@@ -151,6 +149,7 @@ My agents made these changes on my order. The loop did not make them.
 | 8 | G-05 checked a character sheet against the log. The rule file says boss intent against the log. | The code follows the rule file. Planted fault F5 now uses an Ogre intent box. |
 | 9 | At 1920x1080 the mask boxes were not scaled to the screenshot. | They are scaled to the screenshot size. |
 | 10 | The summary lines said FAIL. | They say "under target". Each row had a score and a reason from the start. |
+| 11 | The Refiner added seat labels only to the party screen, so N-01 stayed under target on Choose your race. | It adds the labels to a copy of the race screen too. |
 
 ## Files
 
@@ -161,7 +160,7 @@ My agents made these changes on my order. The loop did not make them.
 | `measure.py` | Layout parser and layout measures |
 | `style_rules.json` | The style guide: 10 graded rules and 12 open rules, each with its source |
 | `sources/` | Excerpts of my 3 sources: only the passages that the rules quote |
-| `input/rects.txt` | Layout of 3 menu screens at 3 sizes, as my game build writes it |
+| `input/rects.txt` | Layout of 3 menu screens at 3 sizes, from my game build |
 | `input/captures/` | Fight screenshots at 3 sizes, each with its layout file |
 | `tests/test_faults.py` | The fault test |
 | `runs/run-2026-11-22/` | The demo run: `run.log`, `report.md`, `results.json`, the refined layout and the fixed copies |

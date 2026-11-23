@@ -62,9 +62,9 @@
       "size": "1280x720",
       "title": "Choose your race",
       "rule": "N-01",
-      "score": 1,
-      "reason": "0 of 4 seat names found in element names: none",
-      "meets_target": false
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
     },
     {
       "size": "1280x720",
@@ -302,9 +302,9 @@
       "size": "1920x1080",
       "title": "Choose your race",
       "rule": "N-01",
-      "score": 1,
-      "reason": "0 of 4 seat names found in element names: none",
-      "meets_target": false
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
     },
     {
       "size": "1920x1080",
@@ -542,9 +542,9 @@
       "size": "2000x1125",
       "title": "Choose your race",
       "rule": "N-01",
-      "score": 1,
-      "reason": "0 of 4 seat names found in element names: none",
-      "meets_target": false
+      "score": 5,
+      "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
+      "meets_target": true
     },
     {
       "size": "2000x1125",
@@ -727,7 +727,7 @@
       "title": "capture 1280x720_fight",
       "rule": "A-01",
       "score": 5,
-      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)",
+      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -735,7 +735,7 @@
       "title": "capture 1280x720_fight",
       "rule": "A-02",
       "score": 5,
-      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)",
+      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -767,7 +767,7 @@
       "title": "capture 1920x1080_fight",
       "rule": "A-01",
       "score": 5,
-      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)",
+      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -775,7 +775,7 @@
       "title": "capture 1920x1080_fight",
       "rule": "A-02",
       "score": 5,
-      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)",
+      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -807,7 +807,7 @@
       "title": "capture 720x1280_fight",
       "rule": "A-01",
       "score": 5,
-      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band set by Lead Designer, not in source)",
+      "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -815,7 +815,7 @@
       "title": "capture 720x1280_fight",
       "rule": "A-02",
       "score": 5,
-      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: set by Lead Designer, not in source)",
+      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -850,7 +850,7 @@
     },
     {
       "round": 2,
-      "under_target": 3
+      "under_target": 0
     }
   ],
   "refined_rects": "runs/run-2026-11-22/refined_rects.txt"

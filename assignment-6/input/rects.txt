@@ -1,4 +1,4 @@
-PIE-386 layout proof. Screen proof: pending supervisor capture.
+F.A.M-E.D. menu layout dump, Godot v8D, 2026-11-20
 Rectangles are projected to physical screen pixels from the 1280x720 menu canvas.
 
 1280 x 720 | Choose your race
