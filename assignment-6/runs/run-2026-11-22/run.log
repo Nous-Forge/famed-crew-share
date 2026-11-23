@@ -6,7 +6,6 @@ ROUND 1 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
 ROUND 1 GENERATE keep G-04 (DD: section 13, Board and log) quote found
 ROUND 1 GENERATE keep G-05 (DD: section 13, Board and log) quote found
 ROUND 1 GENERATE keep A-01 (REV: Semantic colour family table) quote found
-ROUND 1 GENERATE keep A-02 (REV: Look, first paragraph) quote found
 ROUND 1 GENERATE keep N-01 (DD: section 1, roles) quote found
 ROUND 1 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
 ROUND 1 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
@@ -18,7 +17,6 @@ ROUND 1 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 eleme
 ROUND 1 EVAL 1280x720 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 1280x720 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 1280x720 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 1280x720 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 1280x720 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -28,7 +26,6 @@ ROUND 1 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 elem
 ROUND 1 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 1280x720 Choose your class | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 1280x720 Choose your class | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 1 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -38,7 +35,6 @@ ROUND 1 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 ele
 ROUND 1 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 1280x720 This is your party | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 1280x720 This is your party | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 1280x720 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -48,7 +44,6 @@ ROUND 1 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 elem
 ROUND 1 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 1920x1080 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 1920x1080 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 1920x1080 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -58,7 +53,6 @@ ROUND 1 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 ele
 ROUND 1 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 1920x1080 Choose your class | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 1920x1080 Choose your class | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 1 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -68,7 +62,6 @@ ROUND 1 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 el
 ROUND 1 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 1920x1080 This is your party | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 1920x1080 This is your party | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 1920x1080 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -78,7 +71,6 @@ ROUND 1 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 elem
 ROUND 1 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 2000x1125 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 2000x1125 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 2000x1125 Choose your race | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -88,7 +80,6 @@ ROUND 1 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 ele
 ROUND 1 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 2000x1125 Choose your class | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 2000x1125 Choose your class | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 1 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -98,35 +89,28 @@ ROUND 1 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 el
 ROUND 1 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 1 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 1 EVAL 2000x1125 This is your party | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 1 EVAL 2000x1125 This is your party | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 1 EVAL 2000x1125 This is your party | N-01 | score 1 | below target | 0 of 4 seat names found in element names: none
 ROUND 1 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
-ROUND 1 EVAL 1280x720 capture 1280x720_fight | A-02 | score 1 | below target | 25.6% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1280x720 capture 1280x720_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
-ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | A-02 | score 1 | below target | 25.9% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 1920x1080 capture 1920x1080_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | A-01 | score 1 | below target | 0% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
-ROUND 1 EVAL 720x1280 capture 720x1280_fight | A-02 | score 3 | below target | 20.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 1 EVAL 720x1280 capture 720x1280_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 1 RESULT: 12 of 105 row(s) under target (score below 4)
+ROUND 1 RESULT: 9 of 93 row(s) under target (score below 4)
 ROUND 1 MASK boxes drawn on copy 1280x720_fight.png: Board (420,56) 440x440; Artifacts (830,566) 248x72
 ROUND 1 MASK boxes drawn on copy 1920x1080_fight.png: Board (630,84) 660x660; Artifacts (1245,849) 372x108
 ROUND 1 MASK boxes drawn on copy 720x1280_fight.png: Board (140,250) 440x440; Artifacts (654,1036) 248x72
 ROUND 1 REFINE COPY colour remap INSIDE mask 1280x720_fight.png: 40383 chromatic pixels set to palette, mask 211456 px (copy only)
 ROUND 1 REFINE COPY colour remap INSIDE mask 1920x1080_fight.png: 92146 chromatic pixels set to palette, mask 475776 px (copy only)
 ROUND 1 REFINE COPY colour remap INSIDE mask 720x1280_fight.png: 40598 chromatic pixels set to palette, mask 198352 px (copy only)
-ROUND 1 REFINE COPY grey outside mask 1280x720_fight.png: 182092 chromatic pixels set to grey, mask 211456 px (copy only)
-ROUND 1 REFINE COPY grey outside mask 1920x1080_fight.png: 413973 chromatic pixels set to grey, mask 475776 px (copy only)
-ROUND 1 REFINE COPY grey outside mask 720x1280_fight.png: 144649 chromatic pixels set to grey, mask 198352 px (copy only)
 ROUND 1 REFINE COPY visible seat labels added to 1280x720 Choose your race (copy only, 140x28, free space, inside screen)
 ROUND 1 REFINE COPY visible seat labels added to 1280x720 This is your party (copy only, 140x28, free space, inside screen)
 ROUND 1 REFINE COPY visible seat labels added to 1920x1080 Choose your race (copy only, 140x28, free space, inside screen)
@@ -140,7 +124,6 @@ ROUND 2 GENERATE keep G-03 (REV: Pixel and text table, row W3) quote found
 ROUND 2 GENERATE keep G-04 (DD: section 13, Board and log) quote found
 ROUND 2 GENERATE keep G-05 (DD: section 13, Board and log) quote found
 ROUND 2 GENERATE keep A-01 (REV: Semantic colour family table) quote found
-ROUND 2 GENERATE keep A-02 (REV: Look, first paragraph) quote found
 ROUND 2 GENERATE keep N-01 (DD: section 1, roles) quote found
 ROUND 2 GENERATE keep N-02 (DD: section 2, Look and feel (line 27)) quote found
 ROUND 2 GENERATE keep N-03 (TTS: object list (Nickname entries)) quote found
@@ -152,7 +135,6 @@ ROUND 2 EVAL 1280x720 Choose your race | G-03 | score 5 | meets target | 0 eleme
 ROUND 2 EVAL 1280x720 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 1280x720 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1280x720 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 1280x720 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 1280x720 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1280x720 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1280x720 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -162,7 +144,6 @@ ROUND 2 EVAL 1280x720 Choose your class | G-03 | score 5 | meets target | 0 elem
 ROUND 2 EVAL 1280x720 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 1280x720 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1280x720 Choose your class | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 1280x720 Choose your class | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 1280x720 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1280x720 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1280x720 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -172,7 +153,6 @@ ROUND 2 EVAL 1280x720 This is your party | G-03 | score 5 | meets target | 0 ele
 ROUND 2 EVAL 1280x720 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 1280x720 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1280x720 This is your party | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 1280x720 This is your party | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 1280x720 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1280x720 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1280x720 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -182,7 +162,6 @@ ROUND 2 EVAL 1920x1080 Choose your race | G-03 | score 5 | meets target | 0 elem
 ROUND 2 EVAL 1920x1080 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 1920x1080 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1920x1080 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 1920x1080 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 1920x1080 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1920x1080 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1920x1080 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -192,7 +171,6 @@ ROUND 2 EVAL 1920x1080 Choose your class | G-03 | score 5 | meets target | 0 ele
 ROUND 2 EVAL 1920x1080 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 1920x1080 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1920x1080 Choose your class | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 1920x1080 Choose your class | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 1920x1080 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1920x1080 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1920x1080 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -202,7 +180,6 @@ ROUND 2 EVAL 1920x1080 This is your party | G-03 | score 5 | meets target | 0 el
 ROUND 2 EVAL 1920x1080 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 1920x1080 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 1920x1080 This is your party | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 1920x1080 This is your party | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 1920x1080 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 1920x1080 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1920x1080 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -212,7 +189,6 @@ ROUND 2 EVAL 2000x1125 Choose your race | G-03 | score 5 | meets target | 0 elem
 ROUND 2 EVAL 2000x1125 Choose your race | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 2000x1125 Choose your race | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 2000x1125 Choose your race | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 2000x1125 Choose your race | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 2000x1125 Choose your race | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 2000x1125 Choose your race | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 2000x1125 Choose your race | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -222,7 +198,6 @@ ROUND 2 EVAL 2000x1125 Choose your class | G-03 | score 5 | meets target | 0 ele
 ROUND 2 EVAL 2000x1125 Choose your class | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 2000x1125 Choose your class | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 2000x1125 Choose your class | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 2000x1125 Choose your class | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 2000x1125 Choose your class | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 2000x1125 Choose your class | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 2000x1125 Choose your class | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
@@ -232,24 +207,20 @@ ROUND 2 EVAL 2000x1125 This is your party | G-03 | score 5 | meets target | 0 el
 ROUND 2 EVAL 2000x1125 This is your party | G-04 | score None | not measured | not measured: no element named 'log' on this screen
 ROUND 2 EVAL 2000x1125 This is your party | G-05 | score None | not measured | not measured: needs an element named 'intent' or 'ogre' and one named 'log'
 ROUND 2 EVAL 2000x1125 This is your party | A-01 | score None | not measured | NEEDS PNG: no PNG capture or no chromatic pixels at this size
-ROUND 2 EVAL 2000x1125 This is your party | A-02 | score None | not measured | not measured: boss mask missing (no TAG_rects.json next to the PNG)
 ROUND 2 EVAL 2000x1125 This is your party | N-01 | score 5 | meets target | 4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden
 ROUND 2 EVAL 2000x1125 This is your party | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 2000x1125 This is your party | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
-ROUND 2 EVAL 1280x720 capture 1280x720_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1280x720 capture 1280x720_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
-ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 1920x1080 capture 1920x1080_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | A-01 | score 5 | meets target | 100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)
-ROUND 2 EVAL 720x1280 capture 720x1280_fight | A-02 | score 5 | meets target | 0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | N-01 | score None | not measured | NEEDS TEXT: no element names
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | N-02 | score None | not measured | not measured: no element named 'board'
 ROUND 2 EVAL 720x1280 capture 720x1280_fight | N-03 | score None | not measured | GENERATOR CHECK: name checked in the source, not scored on game output
-ROUND 2 RESULT: 0 of 105 row(s) under target (score below 4)
+ROUND 2 RESULT: 0 of 93 row(s) under target (score below 4)
 ROUND 2 STOP: every measured row meets the target

@@ -140,26 +140,6 @@
       "band": "flagged: colour tolerance 24 (RGB distance). Tool setting, not in my GDD (open O-PALETTE-TOL)"
     },
     {
-      "id": "A-02",
-      "name": "Black and white base; colour only on boss and artifact cards",
-      "kind": "aesthetic",
-      "rule": "The established tabletop direction is vintage black and white. Some boss and artifact cards already carry color.",
-      "source": {
-        "file": "REV",
-        "section": "Look, first paragraph",
-        "quote": "vintage black and white"
-      },
-      "measure": "saturation of non-boss, non-artifact elements in the PNG capture; not in rects.txt",
-      "threshold": "colour allowed only on boss and artifact cards",
-      "score": {
-        "5": "under 5 percent of the pixels outside the mask carry colour",
-        "3": "under 20 percent",
-        "1": "20 percent or more"
-      },
-      "status": "NEEDS PNG",
-      "band": "flagged: chroma share of pixels: 5 under 5 percent, 3 under 20 percent, 1 otherwise. Tool setting, not in my GDD (open O-CHROMA-BAND). Pixels inside the Board and Artifacts boxes of WxH_rects.json are left out (the mask)"
-    },
-    {
       "id": "N-01",
       "name": "Four seats",
       "kind": "narrative",
@@ -252,6 +232,12 @@
     }
   ],
   "open": [
+    {
+      "id": "A-02",
+      "rule": "Black and white base outside the Board and Artifacts",
+      "why": "WITHDRAWN 2026-11-22. My GDD says 'The established tabletop direction is vintage black and white' about the tabletop game. It gives role colours and loop colours for the screen. The tool read the passage as 'no colour outside the Board' and turned the screen grey. That reading is not in my source, so the rule is not scored.",
+      "source_check": "REV, Look, first paragraph"
+    },
     {
       "id": "O-SPACING",
       "rule": "Gap between neighbours",

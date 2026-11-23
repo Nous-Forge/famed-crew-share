@@ -53,14 +53,6 @@
     {
       "size": "1280x720",
       "title": "Choose your race",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
-      "meets_target": null
-    },
-    {
-      "size": "1280x720",
-      "title": "Choose your race",
       "rule": "N-01",
       "score": 5,
       "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
@@ -128,14 +120,6 @@
       "rule": "A-01",
       "score": null,
       "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
-      "meets_target": null
-    },
-    {
-      "size": "1280x720",
-      "title": "Choose your class",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
       "meets_target": null
     },
     {
@@ -213,14 +197,6 @@
     {
       "size": "1280x720",
       "title": "This is your party",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
-      "meets_target": null
-    },
-    {
-      "size": "1280x720",
-      "title": "This is your party",
       "rule": "N-01",
       "score": 5,
       "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
@@ -293,14 +269,6 @@
     {
       "size": "1920x1080",
       "title": "Choose your race",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
-      "meets_target": null
-    },
-    {
-      "size": "1920x1080",
-      "title": "Choose your race",
       "rule": "N-01",
       "score": 5,
       "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
@@ -368,14 +336,6 @@
       "rule": "A-01",
       "score": null,
       "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
-      "meets_target": null
-    },
-    {
-      "size": "1920x1080",
-      "title": "Choose your class",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
       "meets_target": null
     },
     {
@@ -453,14 +413,6 @@
     {
       "size": "1920x1080",
       "title": "This is your party",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
-      "meets_target": null
-    },
-    {
-      "size": "1920x1080",
-      "title": "This is your party",
       "rule": "N-01",
       "score": 5,
       "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
@@ -528,14 +480,6 @@
       "rule": "A-01",
       "score": null,
       "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
-      "meets_target": null
-    },
-    {
-      "size": "2000x1125",
-      "title": "Choose your race",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
       "meets_target": null
     },
     {
@@ -613,14 +557,6 @@
     {
       "size": "2000x1125",
       "title": "Choose your class",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
-      "meets_target": null
-    },
-    {
-      "size": "2000x1125",
-      "title": "Choose your class",
       "rule": "N-01",
       "score": 5,
       "reason": "4 of 4 seat names found in element names: Captain, Pathfinder, Lorekeeper, Vaultwarden",
@@ -688,14 +624,6 @@
       "rule": "A-01",
       "score": null,
       "reason": "NEEDS PNG: no PNG capture or no chromatic pixels at this size",
-      "meets_target": null
-    },
-    {
-      "size": "2000x1125",
-      "title": "This is your party",
-      "rule": "A-02",
-      "score": null,
-      "reason": "not measured: boss mask missing (no TAG_rects.json next to the PNG)",
       "meets_target": null
     },
     {
@@ -728,14 +656,6 @@
       "rule": "A-01",
       "score": 5,
       "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)",
-      "meets_target": true
-    },
-    {
-      "size": "1280x720",
-      "title": "capture 1280x720_fight",
-      "rule": "A-02",
-      "score": 5,
-      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -773,14 +693,6 @@
     {
       "size": "1920x1080",
       "title": "capture 1920x1080_fight",
-      "rule": "A-02",
-      "score": 5,
-      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)",
-      "meets_target": true
-    },
-    {
-      "size": "1920x1080",
-      "title": "capture 1920x1080_fight",
       "rule": "N-01",
       "score": null,
       "reason": "NEEDS TEXT: no element names",
@@ -808,14 +720,6 @@
       "rule": "A-01",
       "score": 5,
       "reason": "100% of chromatic pixels inside the boss and artifact mask are in the palette (band: tool setting, not in my GDD)",
-      "meets_target": true
-    },
-    {
-      "size": "720x1280",
-      "title": "capture 720x1280_fight",
-      "rule": "A-02",
-      "score": 5,
-      "reason": "0.0% of pixels outside the boss and artifact mask are chromatic (bands 5%/20%: tool setting, not in my GDD)",
       "meets_target": true
     },
     {
@@ -846,7 +750,7 @@
   "history": [
     {
       "round": 1,
-      "under_target": 12
+      "under_target": 9
     },
     {
       "round": 2,

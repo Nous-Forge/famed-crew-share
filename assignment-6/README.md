@@ -19,9 +19,9 @@ I used the aesthetic loop on my earlier builds as a plain code check. It had no 
 
 | Assignment text | Answer | Proof |
 |---|---|---|
-| "Build an automated, self-correcting AI loop (Generator → Evaluator → Refiner) that rigorously enforces the specific aesthetic and narrative rules" | `voice_loop.py` (narrative, AI model) and `loop.py` (aesthetic) | Voice log line 32: `14 of 16 row(s) under target`. Line 63: `0 of 16`. Screen log line 120: `12 of 105 row(s) under target`. Line 254: `0 of 105` |
+| "Build an automated, self-correcting AI loop (Generator → Evaluator → Refiner) that rigorously enforces the specific aesthetic and narrative rules" | `voice_loop.py` (narrative, AI model) and `loop.py` (aesthetic) | Voice log line 32: `14 of 16 row(s) under target`. Line 63: `0 of 16`. Screen log line 107: `9 of 93 row(s) under target`. Line 225: `0 of 93` |
 | "DO NOT invent a new universe." | `style_rules.json`: every rule has its source, section and quote. `sources/` holds the passages | Each run starts with one line for each rule: `GENERATE keep N-VOICE (REV: Crew voice lines) quote found` |
-| "DO NOT use generic content." | The rules name the Board, the Ogre's intent, the Artifacts, the colour E8000D and the four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden | Screen log line 176: `4 of 4 seat names found` |
+| "DO NOT use generic content." | The rules name the Board, the Ogre's intent, the Artifacts, the colour E8000D and the four seats: Captain, Pathfinder, Lorekeeper, Vaultwarden | Screen log line 156: `4 of 4 seat names found` |
 | "DO NOT use binary pass/fail grading. The Evaluator must output a SCORE and a REASON." | Every row has a score from 1 to 5 and a reason. Target: 4 | `report.md` in each run folder |
 | "DO NOT intervene in the loop." | One command for each loop. It asks nothing until it ends | The `REFINE` lines and the `STOP` line of each log |
 
@@ -35,7 +35,6 @@ Voice log: `runs/voice-run-2026-11-22/run.log`. Screen log: `runs/run-2026-11-22
 | N-NOINVENT | Narrative | "Avoid invented backstory, claims about unverified bosses and instructions that contradict the actual rules." | GDD v8 review, Crew voice lines |
 | N-01 | Narrative | The four seats: "Captain, Pathfinder, Lorekeeper, Vaultwarden" | Design decisions, section 1 |
 | A-01 | Aesthetic | Colours on the Board and Artifacts come from my palette: "Core Combat \| E8000D" | GDD v8 review, colour table |
-| A-02 | Aesthetic | "vintage black and white" outside the Board and Artifacts | GDD v8 review, Look |
 | G-01, G-03 | Layout | No overlap, all on screen: "Readable cards, intent and motion" | GDD v8 review, row W3 |
 | G-02 | Layout | "Scroll or expand the hand; never shrink text" | Design decisions, section 13 |
 | G-04 | Layout | "3 log tabs at the right" | Design decisions, section 13 |
@@ -86,26 +85,27 @@ Input: 3 menu screens and the fight screen of my Godot build, each at 3 window s
 
 | Round | Rows under target |
 |---|---|
-| 1 | 12 of 105 |
-| 2 | 0 of 105 |
+| 1 | 9 of 93 |
+| 2 | 0 of 93 |
 
 | Rule and screen | Round 1 | Round 2, on the copy |
 |---|---|---|
 | A-01, fight | Score 1. "0% of chromatic pixels inside the boss and artifact mask are in the palette" | Score 5. "100% ..." |
-| A-02, fight | Score 1. "25.6% of pixels outside the boss and artifact mask are chromatic" | Score 5. "0.0% ..." |
 | N-01, This is your party | Score 1. "0 of 4 seat names found in element names: none" | Score 5. "4 of 4 seat names found ..." |
 
-| My build, round 1 | The mask (red): Board and Artifacts | After the Refiner, round 2 |
-|---|---|---|
-| ![fight screen of my build](input/captures/1280x720_fight.png) | ![mask](runs/run-2026-11-22/round1_maskbox_1280x720_fight.png) | ![fixed copy](runs/run-2026-11-22/round1_png_desat/1280x720_fight.png) |
+| My build, round 1 | The Refiner's copy, round 2 |
+|---|---|
+| ![fight screen of my build](input/captures/1280x720_fight.png) | ![copy with palette colours](runs/run-2026-11-22/round1_png_palette/1280x720_fight.png) |
 
-Of the 105 rows, 42 have a score and 63 say "not measured" with the reason (for example, a menu has no screenshot, so it gets no colour score).
+The copy is a marker and not final art. On the Board and the Artifacts it sets each coloured pixel to the nearest colour of my palette. It shows where my build leaves the palette.
+
+Of the 93 rows, 39 have a score and 54 say "not measured" with the reason (for example, a menu has no screenshot, so it gets no colour score).
 
 Fault test: 5 planted layout faults, 5 caught, each with a score and a reason (`runs/fault-test/fault_test.txt`).
 
 ## Where I use it in my production
 
-These runs used the aesthetic loop only, before the AI loop existed.
+These runs used the aesthetic loop only, before the AI loop existed. They still had rule A-02 (see below), so their counts are higher than they are today.
 
 | Date | Build | Rows | With a score | Under target | What I did with the reasons |
 |---|---|---|---|---|---|
@@ -113,6 +113,10 @@ These runs used the aesthetic loop only, before the AI loop existed.
 | 2026-11-20 | Godot v8D, review | 165 | 71 | 34 | Review report, next to 16 findings by eye |
 | 2026-11-21 | Godot v9A | 30 | 15 | 2 | Portrait layout findings in the art check |
 | 2026-11-22 | Godot v8E | 195 | 88 | 41 | The build failed the style review. The rows are the open fix list |
+
+## A rule I withdrew
+
+Rule A-02 said: black and white outside the Board and the Artifacts. Its Refiner turned the rest of the screen grey. The result looked wrong, and the rule was wrong. My GDD says "The established tabletop direction is vintage black and white" about the tabletop game, and it gives role colours and loop colours for the screen. The tool had read more into the passage than it says. A-02 is now an open rule in `style_rules.json`, with no score and no fix. In my earlier builds this rule put the fight screen under target, and that was a false finding.
 
 ## Limits
 
