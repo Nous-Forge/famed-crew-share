@@ -53,7 +53,7 @@ Defeat the Ogre before your party falls.
 - **Pass confirmation:** the game asks before you pass while a move, action or usable card is left. Turn the question off with "Do not ask me this again".
 - **Tutorial:** a tutorial book on the setup screens and in game. "Got it" hides the guidance. "Open tutorial" brings back the current step.
 - **Camera:** 2.5D and 2D views share one set of buttons in a fixed place. Reset view shows the whole board.
-- **Boss intro:** Start Combat plays the Ogre intro cinematic.
+- **Boss intro:** the Ogre intro cinematic plays when the fight starts.
 
 ## Win and loss
 
