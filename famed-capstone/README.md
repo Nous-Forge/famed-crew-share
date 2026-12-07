@@ -46,6 +46,15 @@ Defeat the Ogre before your party falls.
 - Press E to end your turn.
 - Guidance arrows mark the best option. Turn them off under "Do not display tutorials".
 
+## Features
+
+- **Turn panel:** shows the unit on turn: its HP, steps, tokens, buffs, debuffs, hand, deck, discard and RFD. It works for heroes, AI heroes, elites and enemies.
+- **Guidance arrows:** a large glowing arrow marks the best option. Smaller arrows mark other helpful options. A Pass arrow shows when nothing else helps.
+- **Pass confirmation:** the game asks before you pass while a move, action or usable card is left. Turn the question off with "Do not ask me this again".
+- **Tutorial:** a tutorial book on the setup screens and in game. "Got it" hides the guidance. "Open tutorial" brings back the current step.
+- **Camera:** 2.5D and 2D views share one set of buttons in a fixed place. Reset view shows the whole board.
+- **Boss intro:** Start Combat plays the Ogre intro cinematic.
+
 ## Win and loss
 
 - **Win:** the Ogre falls.
