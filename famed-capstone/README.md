@@ -1,6 +1,6 @@
 # F.A.M-E.D.: Fire Age Main-Eterra Dungeoneers
 
-- YouTube: [YOUTUBE_LINK_PLACEHOLDER]
+- YouTube: https://www.youtube.com/watch?v=08XPfWdkOYE
 - itch.io: https://pierofolly.itch.io/famed-browser-preview
   Password for the itch.io page: magic. The teacher can play online or download from that page.
 
