@@ -1,0 +1,2 @@
+# Keep file bytes exact on every system: the pipeline checks file hashes.
+* -text

@@ -5,7 +5,7 @@
     {
       "id": "current-gdd",
       "filename": "FAMED-GDD-source.txt",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\prep\\famed-a4-v15-20261109T0242Z\\semantics-contribution\\fixtures\\captain-calm-final14\\FAMED-GDD-source.fixture.txt",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\prep\\famed-a4-v15-20261109T0242Z\\semantics-contribution\\fixtures\\captain-calm-final14\\FAMED-GDD-source.fixture.txt",
       "originalSha256": "6e702eaf0a427235fe59f645894c5addb5ad9e892860a57a4193e2f4ade7fd46",
       "version": "Controlled Captain calm-direction fixture from final14sourcecorpus",
       "authority": "current-packaged-design",
@@ -16,7 +16,7 @@
     {
       "id": "current-cards",
       "filename": "cards-source.json",
-      "originalPath": "C:\\Users\\wolfi\\Documents\\Codex\\famed-complete-gdd-v1-work\\famed-crew-share-improved-v1\\docs\\game-design\\cards-source.json",
+      "originalPath": "C:\\Users\\user\\Documents\\Codex\\famed-complete-gdd-v1-work\\famed-crew-share-improved-v1\\docs\\game-design\\cards-source.json",
       "originalSha256": "8521484e7dfaef4ae64777e5fc3343a678344b31d30e8b9f772c6f8bbafa1065",
       "version": "v14B retained 16 original Dungeon card records",
       "authority": "current-card-text",
@@ -49,7 +49,7 @@
     {
       "id": "assignment3-v11",
       "filename": "FAMED_Assignment3_Agent_Crew_Report_v11.docx",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\assignments\\a3-report-v11\\FAMED_Assignment3_Agent_Crew_Report_v11.docx",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\assignments\\a3-report-v11\\FAMED_Assignment3_Agent_Crew_Report_v11.docx",
       "originalSha256": "a4636e067b16fcbf8c54b63126bdff07c4775fb25a32255259831fa83438ebf8",
       "version": "Assignment3 v11",
       "authority": "historical-context",
@@ -60,7 +60,7 @@
     {
       "id": "assignment3-v12",
       "filename": "FAMED_Assignment3_Agent_Crew_Report_v12.docx",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\assignments\\a3-report-v11\\FAMED_Assignment3_Agent_Crew_Report_v12.docx",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\assignments\\a3-report-v11\\FAMED_Assignment3_Agent_Crew_Report_v12.docx",
       "originalSha256": "8b6b9bab70cb09cfffceb4ddf42198cd887dc193115fcc93a0c2deca0900a10d",
       "version": "Assignment3 v12",
       "authority": "historical-context",
@@ -71,7 +71,7 @@
     {
       "id": "assignment3-v13",
       "filename": "FAMED_Agent_Crew_Report_v13.docx",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\assignments\\a3-report-v11\\FAMED_Agent_Crew_Report_v13.docx",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\studio\\assignments\\a3-report-v11\\FAMED_Agent_Crew_Report_v13.docx",
       "originalSha256": "2d22953616e9259e72007547da90b5054de3645ed0d5b0dcab56dacde74fe22b",
       "version": "Assignment3 v13",
       "authority": "historical-context",
@@ -82,7 +82,7 @@
     {
       "id": "assignment4-v14",
       "filename": "FAMED_Agent_Crew_Report_v14.docx",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\Assignment 4\\FAMED_Agent_Crew_Report_v14.docx",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\Assignment 4\\FAMED_Agent_Crew_Report_v14.docx",
       "originalSha256": "eb3023fa7374f154c0c5e75d858de5e4e8db2ff02b4291987194357a9e99adf4",
       "version": "Assignment4 v14",
       "authority": "historical-context",
@@ -93,7 +93,7 @@
     {
       "id": "assignment4-v14b",
       "filename": "FAMED_Agent_Crew_Report_v14B.docx",
-      "originalPath": "C:\\Users\\wolfi\\Documents\\Codex\\famed-complete-gdd-v1-work\\famed-crew-share-improved-v1\\docs\\FAMED_Agent_Crew_Report_v14B.docx",
+      "originalPath": "C:\\Users\\user\\Documents\\Codex\\famed-complete-gdd-v1-work\\famed-crew-share-improved-v1\\docs\\FAMED_Agent_Crew_Report_v14B.docx",
       "originalSha256": "e43c14108d479bc6ee3f3c48ff678cf7d6532c75069a45af56b6ce1d36da50b7",
       "version": "Assignment4 v14B",
       "authority": "historical-context",
@@ -104,7 +104,7 @@
     {
       "id": "full-gdd-v8",
       "filename": "FAMED_Assignment4_GDD_v8_review.txt",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\docs\\studio\\assignments\\a4-content-pipeline\\documents\\v8-review\\FAMED_Assignment4_GDD_v8_review.txt",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\docs\\studio\\assignments\\a4-content-pipeline\\documents\\v8-review\\FAMED_Assignment4_GDD_v8_review.txt",
       "originalSha256": "0dbadc9ecd43adf5cfd358820517e4c4e84975cc5d8f9cc07f90f0220df7b0af",
       "version": "Assignment4 GDD v8 review full text",
       "authority": "historical-design-review",
@@ -126,7 +126,7 @@
     {
       "id": "design-draft1",
       "filename": "gdd.txt",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\gdd\\gdd.txt",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\gdd\\gdd.txt",
       "originalSha256": "9b7cc65162971588f801653fcf4fd0cfd89d18fc91e5e0663a19172c6139dd89",
       "version": "GDD draft1 retained text 20 October2026; Assignment1 mapping unverified",
       "authority": "historical-design-draft",
@@ -137,7 +137,7 @@
     {
       "id": "design-draft2",
       "filename": "gdd-draft2.txt",
-      "originalPath": "C:\\Users\\wolfi\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\gdd\\gdd-draft2.txt",
+      "originalPath": "C:\\Users\\user\\OneDrive\\Documentos\\KhiRho_studios\\.claude\\worktrees\\context-ee5a87\\docs\\gdd\\gdd-draft2.txt",
       "originalSha256": "3cdaf9e703f63f317dce528e9eb216014ab2e425a8166fc3c53b83bdd1800ad0",
       "version": "GDD draft2 retained text 25 October2026; Assignment2 mapping unverified",
       "authority": "historical-design-draft",

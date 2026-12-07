@@ -3,7 +3,7 @@ Feature to add: Region deck (id region).
 RAG evidence (the design sources):
 [rag/owner-playtest] requested_direction make all three effect paragraphs readable expose context eligible paragraphs as distinct interactive regions with a light preview tooltip
 [rag/studio-sounds] n a cloud relay with one appid and region is simpler in practice the real cost is the account gate and no lan or offline path
-[rag/studio-sounds] n n sources n repo files n c users wolfi onedrive documentos khirho_studios docs studio prep 2026 10 28_network study option unreal eos md n c users wolfi onedrive documentos khirho_studios docs studio prep 2026 10 28_network study option p
+[rag/studio-sounds] n n sources n repo files n c users user onedrive documentos khirho_studios docs studio prep 2026 10 28_network study option unreal eos md n c users user onedrive documentos khirho_studios docs studio prep 2026 10 28_network study option p
 [rag/studio-sounds] both machines need the same appid appversion fusion build and by implication the same region set select with one code for example usw
 [rag/studio-sounds] the region page does not say outright that players must share a region
 [rag/studio-sounds] n https doc photonengine com fusion unreal current getting started quick start guide https doc photonengine com fusion unreal v3 manual connection md https doc photonengine com fusion unreal v3 reference regions md https doc photonengine co

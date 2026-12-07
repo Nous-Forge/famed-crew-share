@@ -149,8 +149,8 @@
     },
     {
       "path": "docs/rag/source-manifest.json",
-      "bytes": 9163,
-      "sha256": "35dc7d35b573d4f384fcd49517dd86aea296b2a3e6118b884b5f199c478eb05f"
+      "bytes": 9153,
+      "sha256": "bed8b647109bfa517972edfcd53ef732be6b72a512055c9a26166ad411dc8512"
     },
     {
       "path": "docs/rag/sources/assignment3-v11.json",
@@ -334,8 +334,8 @@
     },
     {
       "path": "tests/fixtures/captain-calm-final14/source-manifest.json",
-      "bytes": 9861,
-      "sha256": "198f1aed99927f12e7472ad550edfbb2de0479c59f62e40f2dc3b8b842cd556b"
+      "bytes": 9851,
+      "sha256": "5fdaeffd9f447499ba204b9449749909dc5a06b647a75cfbe276cc7b31f56ee8"
     },
     {
       "path": "tests/fixtures/captain-calm-final14/sources/assignment3-v11.json",
