@@ -60,3 +60,10 @@ My agent reads my ranked design sources, scans my Godot combat code, scores what
 ## Assignment 6: Style guide agent
 
 My style guide agent holds the aesthetic and narrative rules of F.A.M-E.D., each with the passage of my GDD it comes from. An AI model writes crew voice lines, an Evaluator gives each line a score and a reason, and the model rewrites the lines from the reasons. A second loop scores and fixes the screens of my Godot build. No person acts during a run. See [assignment-6/README.md](assignment-6/README.md).
+
+## Final capstone: F.A.M-E.D.
+
+The final game for the course. Play it in the browser and read how to play in [famed-capstone/README.md](famed-capstone/README.md).
+
+- itch.io: https://pierofolly.itch.io/famed-browser-preview
+- YouTube: https://www.youtube.com/watch?v=08XPfWdkOYE
