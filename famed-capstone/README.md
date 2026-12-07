@@ -1,7 +1,7 @@
 # FAMED Capstone Game
 
 - YouTube: [YOUTUBE_LINK_PLACEHOLDER]
-- itch.io: [ITCH_IO_LINK_PLACEHOLDER]
+- itch.io: https://pierofolly.itch.io/famed-browser-preview
 
 FAMED Capstone Game is the final game for the course capstone. The game is not in this repository. Download it from the itch.io page above.
 
@@ -29,10 +29,10 @@ Windows 10 or 11 (64-bit). No internet connection is needed.
 - Trap tiles stay on the board after you leave. They block movement for heroes and enemies. Walk around them.
 - Find the elites. Then find the final boss.
 
-## Boss fight: the Ogre
+## Boss fight: the Troll of Menegroth
 
 - Move up to your range. Blue tiles show where a hero can go.
-- Attack from a red tile next to the Ogre. A red die rolls against a grey die.
+- Attack from a red tile next to the Troll. A red die rolls against a grey die.
 - Defend instead of attacking if a hero needs protection.
 - Press E to end your turn.
 
@@ -42,7 +42,7 @@ Windows 10 or 11 (64-bit). No internet connection is needed.
 |---|---|
 | Choose a tile, card or button | Click |
 | Move | Arrow keys, or click a blue tile |
-| Attack | A, then click a red tile next to the Ogre |
+| Attack | A, then click a red tile next to the Troll |
 | Defend (guard this turn) | D |
 | End your turn | E, or the END TURN button |
 | Undo one move | Z |
@@ -54,7 +54,7 @@ Windows 10 or 11 (64-bit). No internet connection is needed.
 
 ## Win and loss
 
-- **Win:** the Ogre falls.
+- **Win:** the Troll of Menegroth falls.
 - **Loss:** the party falls.
 - **Draw:** the fight reaches the round limit.
 
