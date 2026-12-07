@@ -1,9 +1,18 @@
-# FAMED Capstone Game
+# F.A.M-E.D.: Fire Age Main-Eterra Dungeoneers
 
 - YouTube: [YOUTUBE_LINK_PLACEHOLDER]
 - itch.io: https://pierofolly.itch.io/famed-browser-preview
+  Password for the itch.io page: magic. The teacher can play online or download from that page.
 
-FAMED Capstone Game is the final game for the course capstone. The game is not in this repository. Download it from the itch.io page above.
+F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building game for 1 to 4 players. It is the final game for the course capstone. The game is not in this repository. Download it from the itch.io page above.
+
+## The world
+
+- F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers.
+- Four Dungeoneers play as one crew. Each player owns one crew seat and its cards.
+- The Captain leads the crew's choices. The Pathfinder moves across the board. The Lorekeeper explains what the crew knows. The Vaultwarden manages resources and artifacts.
+- The boss is the Troll of Menegroth.
+- The game brings together battles, dungeon crawling and landscape exploration.
 
 ## Requirements
 
