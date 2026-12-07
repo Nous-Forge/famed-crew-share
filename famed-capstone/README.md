@@ -2,9 +2,8 @@
 
 - YouTube: https://www.youtube.com/watch?v=08XPfWdkOYE
 - itch.io: https://pierofolly.itch.io/famed-browser-preview
-  Password for the itch.io page: magic. The teacher can play online or download from that page.
 
-F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building game for 1 to 4 players. It is the final game for the course capstone. The game is not in this repository. Download it from the itch.io page above.
+F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building game for 1 to 4 players. It is the final game for the course capstone. The game is not in this repository. Play it online or download it from the itch.io page above.
 
 ## The world
 
