@@ -15,13 +15,14 @@ F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and de
 
 ## Requirements
 
-Windows 10 or 11 (64-bit). No internet connection is needed.
+A desktop web browser (Chrome, Edge or Firefox) with a keyboard and a mouse. Nothing to install.
 
 ## Start
 
-1. Keep all files of the game folder together.
-2. Double-click `FAMED.exe`.
-3. Press any key on the title screen.
+1. Open the itch.io page: https://pierofolly.itch.io/famed-browser-preview
+2. Click **Run game** and wait for the game to load.
+3. Press any key on the title screen, then choose **START**.
+4. Use the fullscreen button at the bottom right of the game for a larger view.
 
 ## Choose your race and class
 
