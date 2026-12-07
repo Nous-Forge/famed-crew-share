@@ -66,4 +66,5 @@ My style guide agent holds the aesthetic and narrative rules of F.A.M-E.D., each
 The final game for the course. Play it in the browser and read how to play in [famed-capstone/README.md](famed-capstone/README.md).
 
 - itch.io: https://pierofolly.itch.io/famed-browser-preview
-- YouTube: https://www.youtube.com/watch?v=08XPfWdkOYE
+- YouTube, gameplay walkthrough: https://www.youtube.com/watch?v=CI6Sh522048
+- YouTube, studio pipeline walkthrough: https://www.youtube.com/watch?v=08XPfWdkOYE

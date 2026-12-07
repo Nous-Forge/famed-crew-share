@@ -1,6 +1,7 @@
 # F.A.M-E.D.: Fire Age Main-Eterra Dungeoneers
 
-- YouTube: https://www.youtube.com/watch?v=08XPfWdkOYE
+- YouTube, gameplay walkthrough: https://www.youtube.com/watch?v=CI6Sh522048
+- YouTube, studio pipeline walkthrough: https://www.youtube.com/watch?v=08XPfWdkOYE
 - itch.io: https://pierofolly.itch.io/famed-browser-preview
 
 F.A.M-E.D. is Fire Age Main-Eterra Dungeoneers, a cooperative exploration and deck-building game for 1 to 4 players. It is the final game for the course capstone. The game is not in this repository. Play it online on the itch.io page above.
